@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="玻璃里的假森林：先看见反光的错觉，再为一扇窗记录疑似漏贴与未测区域，导出复查卡。">
+  <meta name="referrer" content="no-referrer">
+  <title>玻璃里的假森林 · 单窗防鸟撞复查</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/print.css" media="print">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inspect-title">跳过演示，复查我的窗</a>
+  <header class="site-header">
+    <a class="brand" href="#see"><img src="./assets/mark.svg" width="38" height="38" alt=""><span>玻璃里的假森林<small>一扇窗的自然观察笔记</small></span></a>
+    <nav aria-label="页面导航"><a href="#see">01 看示例</a><a href="#inspect">02 复查我的窗</a><a href="#preview">03 复查卡</a></nav>
+    <span class="header-note">HACK4GOOD <b>2026</b></span>
+  </header>
+  <main>
+    <section id="see" class="exhibit section-wrap" aria-labelledby="see-title">
+      <div class="exhibit-heading">
+        <div><p class="eyebrow"><span class="tiny-square"></span> FIELD NOTE 01 / 看示例</p><h1 id="see-title">哪边是玻璃<span class="question-mark">？</span></h1></div>
+        <div class="hero-intro"><p>我们看见一扇窗，<br>鸟儿可能看见另一片森林。</p><a class="text-link" href="#inspect-title">跳过演示，直接复查 <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <figure class="reveal-figure">
+        <div class="reveal-stage" id="reveal-stage">
+          <img class="scene" src="./assets/forest.svg" width="1200" height="600" alt="森林树影的原创示意图；拖动分割线会揭示同一片树影其实映在玻璃上。" draggable="false">
+          <img class="scene reveal-glass" src="./assets/glass.svg" width="1200" height="600" alt="" draggable="false">
+          <span class="image-label left-label">看到的倒影</span><span class="image-label right-label">实际的玻璃</span>
+          <div class="reveal-divider" aria-hidden="true"><span>‹ ›</span></div>
+          <span class="image-footnote">同一片树影 · 示意而非现场照片</span>
+        </div>
+        <figcaption class="reveal-controls">
+          <button class="quiet-button" id="show-reflection" type="button">看倒影</button>
+          <div class="range-wrap"><label for="reveal-range">拖动，揭开这层错觉 <span aria-hidden="true">↔</span></label><input id="reveal-range" type="range" min="0" max="100" value="50" aria-describedby="reveal-help"></div>
+          <button class="quiet-button" id="show-glass" type="button">看玻璃</button>
+        </figcaption>
+      </figure>
+      <p class="caption" id="reveal-help">两侧都是同一扇窗的示意。玻璃会反射树木与天空，并不意味着前方可以穿行。滑杆也支持键盘方向键、Home 和 End。</p>
+      <div class="comparison-heading"><div><p class="eyebrow">不是贴上了，就结束了</p><h2>同一扇窗，三种贴法。</h2></div><p class="caption">切换观察，留意标记之间的空隙。<br>插图不按实测比例，不用来量间距。</p></div>
+      <div class="comparison">
+        <div class="treatment-options" role="group" aria-label="三种示例贴法">
+          <button class="treatment" type="button" data-treatment="none" aria-pressed="true"><span class="option-number">01</span><span><strong>没贴</strong><small>完整树影，仍像一条通路</small></span><span class="option-arrow" aria-hidden="true">↗</span></button>
+          <button class="treatment" type="button" data-treatment="hawk" aria-pressed="false"><span class="option-number">02</span><span><strong>单张鹰形贴纸</strong><small>有一张标记，不等于覆盖整窗</small></span><span class="option-arrow" aria-hidden="true">↗</span></button>
+          <button class="treatment" type="button" data-treatment="uniform" aria-pressed="false"><span class="option-number">03</span><span><strong>均匀外侧标记</strong><small>让玻璃表面持续可见</small></span><span class="option-arrow" aria-hidden="true">↗</span></button>
+        </div>
+        <div class="treatment-panel">
+          <div class="treatment-stage" id="treatment-stage" data-mode="none" role="img" aria-label="没贴：玻璃上的大片倒影没有标记覆盖。">
+            <img class="scene" src="./assets/forest.svg" width="1200" height="600" alt="" draggable="false">
+            <img class="scene" src="./assets/glass.svg" width="1200" height="600" alt="" draggable="false">
+            <img class="hawk-sticker" src="./assets/hawk.svg" width="200" height="130" alt="" hidden>
+            <img class="uniform-markers scene" src="./assets/markers.svg" width="1200" height="600" alt="" hidden>
+            <div class="demo-gap"><span>仍有大空隙</span></div>
+          </div>
+          <p class="treatment-caption" id="treatment-caption" aria-live="polite">没有标记时，整片倒影都可能让玻璃不易被识别。</p>
+        </div>
+      </div>
+      <aside class="source-note"><span class="eyebrow">来源建议 ≠ 本工具判定</span><p>USGS 建议：标记放在玻璃<strong>外侧</strong>，按 2 英寸 × 2 英寸（约 5.08 厘米 × 5.08 厘米）网格布置。这里的三种贴法只是原理示意，不是安装模板，也不代表效果认证。<a href="https://www.usgs.gov/faqs/how-can-i-stop-birds-repeatedly-hitting-my-windows?items_per_page=12" target="_blank" rel="noopener noreferrer">阅读 USGS 原文 ↗</a></p></aside>
+      <div class="section-actions"><a class="button primary" href="#inspect-title">从我的一扇窗开始 <span aria-hidden="true">↗</span></a><button class="text-button" id="demo-card" type="button">先看一张演示复查卡</button></div>
+    </section>
+
+    <section id="inspect" class="inspection-section" aria-labelledby="inspect-title">
+      <div class="section-wrap">
+        <div class="section-title"><div><p class="eyebrow">FIELD NOTE 02 / 复查我的窗</p><h2 id="inspect-title" tabindex="-1">把不确定，认真记下来。</h2></div><p>不判合格，只留下可复查的线索。<br>一次记录一扇窗，不需要地址或照片。</p></div>
+        <div class="privacy-note"><strong>仅在当前浏览器处理</strong><span>刷新或关闭会清空记录，请先打印或保存复查卡。不上传、不追踪。</span></div>
+        <form id="window-form" novalidate autocomplete="off">
+          <fieldset><legend><span class="step-index">A</span> 记录窗格</legend>
+            <div class="window-fields">
+              <div class="field"><label for="window-width">实测宽度 <span>必填</span></label><input id="window-width" name="width" inputmode="decimal" type="text" placeholder="例如 120" aria-describedby="width-error" maxlength="16"><small id="width-error" class="field-error"></small></div>
+              <div class="field"><label for="window-height">实测高度 <span>必填</span></label><input id="window-height" name="height" inputmode="decimal" type="text" placeholder="例如 150" aria-describedby="height-error" maxlength="16"><small id="height-error" class="field-error"></small></div>
+              <div class="field"><label for="window-unit">输入单位</label><select id="window-unit" name="unit"><option value="cm">厘米（cm）</option><option value="mm">毫米（mm）</option></select></div>
+              <div class="field"><label for="observation-date">观察日期 <span>必填</span></label><input id="observation-date" type="date" name="date" aria-describedby="date-error"><small id="date-error" class="field-error"></small></div>
+            </div>
+            <div class="field"><label for="window-notes">整窗备注 <span>选填 · 不填写地址或联系方式</span></label><textarea id="window-notes" name="notes" rows="2" maxlength="1000" placeholder="例如：外侧标记有脱落，需安排安全位置复查。"></textarea></div>
+            <p class="caption" id="dimension-summary" aria-live="polite">尺寸未填；图框暂为定位示意，不能代替测量。</p>
+          </fieldset>
+        </form>
+        <fieldset class="region-fieldset"><legend><span class="step-index">B</span> 标记需要再看一眼的地方</legend>
+          <div class="inspection-grid">
+            <div class="drawing-column">
+              <div class="drawing-toolbar"><span>正面观察 · 左上角为原点</span><button class="quiet-button" id="draw-toggle" type="button" aria-pressed="false">开启框选</button></div>
+              <div id="drawing-host" class="drawing-host" aria-describedby="drawing-help"></div>
+              <div class="legend"><span><i class="hatch-key"></i>疑似漏贴</span><span><i class="untested-key"></i>待测（未测）</span></div>
+              <p class="caption" id="drawing-help">开启框选后，在图框中拖动；也可直接填右侧位置表单。框选只定位，不会推算实测间距。</p>
+              <p class="safety-note">只能在安全位置观察和测量。无法安全到达的区域请标“待测（未测）”，不要攀爬或探身。</p>
+            </div>
+            <form id="region-form" class="region-form" novalidate autocomplete="off">
+              <div class="form-title"><h3 id="region-form-title">添加区域</h3><span id="next-region-id" class="mono">#01</span></div>
+              <div class="field"><label for="region-status">区域状态</label><select id="region-status" name="status"><option value="suspected">疑似漏贴</option><option value="unmeasured">待测（未测）</option></select></div>
+              <p class="caption">位置按窗格百分比填写；例如左 10、上 20、宽 25、高 30。不是厘米。</p>
+              <div class="position-fields">
+                <div class="field"><label for="region-x">距左侧 %</label><input id="region-x" name="x" type="text" inputmode="decimal" maxlength="12" aria-describedby="region-error"></div>
+                <div class="field"><label for="region-y">距顶部 %</label><input id="region-y" name="y" type="text" inputmode="decimal" maxlength="12" aria-describedby="region-error"></div>
+                <div class="field"><label for="region-width">区域宽 %</label><input id="region-width" name="width" type="text" inputmode="decimal" maxlength="12" aria-describedby="region-error"></div>
+                <div class="field"><label for="region-height">区域高 %</label><input id="region-height" name="height" type="text" inputmode="decimal" maxlength="12" aria-describedby="region-error"></div>
+              </div>
+              <div class="field"><label for="region-gap">标记间实测间距 <span>选填</span></label><div class="inline-field"><input id="region-gap" name="gap" type="text" inputmode="decimal" maxlength="16" placeholder="未测请留空" aria-describedby="gap-help region-error"><select id="gap-unit" name="gapUnit" aria-label="间距单位"><option value="cm">厘米</option><option value="mm">毫米</option></select></div><small id="gap-help">只填现场实测值。留空表示未测，不等于 0。</small></div>
+              <div class="field"><label for="region-notes">区域备注 <span>选填</span></label><textarea id="region-notes" name="notes" rows="2" maxlength="1000" placeholder="例如：右侧边缘有一片未覆盖，待复核。"></textarea></div>
+              <p class="field-error" id="region-error" role="alert"></p>
+              <div class="form-actions"><button class="button primary" id="save-region" type="submit">添加区域</button><button class="quiet-button" id="cancel-region" type="button">清空表单</button></div>
+            </form>
+          </div>
+        </fieldset>
+        <div class="record-list-heading"><h3>已记录区域 <span id="region-count" class="count">0</span></h3><span class="caption">编号保留，删除后不重新排序</span></div>
+        <p id="empty-regions" class="empty-state">尚未记录问题<span>这不代表没有风险，也不代表整窗合格。</span></p>
+        <ol id="region-list" class="region-list"></ol>
+        <p id="record-message" class="caption" role="status"></p>
+        <div class="section-actions"><button class="button primary" id="preview-own" type="button">预览我的复查卡 <span aria-hidden="true">↗</span></button><p class="caption">预览前请先保存正在编辑的区域。</p></div>
+      </div>
+    </section>
+
+    <section id="preview" class="section-wrap preview-section" aria-labelledby="preview-title">
+      <div class="section-title"><div><p class="eyebrow">FIELD NOTE 03 / 留下一张复查卡</p><h2 id="preview-title" tabindex="-1">让下一次复查，有迹可循。</h2></div><p>这是一张观察记录，<br>不是防鸟撞认证。</p></div>
+      <div class="preview-toolbar" id="preview-toolbar" hidden><p id="preview-mode" role="status"></p><div class="form-actions"><button class="quiet-button" id="back-edit" type="button">返回修改</button><button class="button primary" id="print-card" type="button">打印 / 保存 PDF</button></div></div>
+      <p class="caption print-help" id="print-help" hidden>浏览器打印中选择 A4、纵向、默认缩放，并关闭页眉页脚；可选择“另存为 PDF”。内容较长时会自动续页，不会截断备注。</p>
+      <div class="preview-empty" id="preview-empty"><img src="./assets/mark.svg" width="52" height="52" alt=""><h3>一扇窗，一份认真记录。</h3><p>填写窗格尺寸与日期后，点击“预览我的复查卡”。<br>也可以先看看标有“演示数据”的固定示例。</p><button class="quiet-button" id="preview-demo-empty" type="button">查看演示卡</button></div>
+      <article id="review-card" class="review-card" aria-label="单窗防鸟撞复查卡" hidden></article>
+      <p id="print-fallback" class="print-fallback">尚未生成可打印的复查卡。请填写有效尺寸与日期，再预览；或选择演示卡。</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div><strong>玻璃里的假森林</strong><p>面向社区志愿者、物业与公共场馆的单窗防鸟撞复查工具。</p></div><p>不预测鸟撞概率 · 不自动判定整窗合格<br>2026 Qoder 高校创造力大赛 Hack4Good · 待发布</p></footer>
+  <noscript><p class="noscript">请启用 JavaScript 后使用复查与导出功能。记录只在浏览器当前页面处理，不上传。</p></noscript>
+</body>
+</html>

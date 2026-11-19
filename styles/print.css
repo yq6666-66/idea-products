@@ -1,0 +1,32 @@
+@page { size: A4 portrait; margin: 14mm; }
+@media print {
+  :root { --paper: #fff; --surface: #fff; --ink: #000; --muted: #222; --green: #000; --line: #777; --accent: #000; --orange: #000; --soft-green: #fff; }
+  html, body { margin: 0; padding: 0; background: #fff; color: #000; font-size: 10pt; }
+  body > :not(main), main > :not(#preview), #preview > :not(#review-card):not(#print-fallback) { display: none !important; }
+  #preview { max-width: none; margin: 0; padding: 0; }
+  #review-card { box-shadow: none; border: 0; max-width: none; width: 100%; padding: 0; margin: 0; font-size: 9pt; }
+  #review-card[hidden] { display: none !important; }
+  #review-card:not([hidden]) ~ #print-fallback { display: none !important; }
+  #print-fallback { display: block; }
+  .card-heading { display: flex; flex-wrap: nowrap; border-bottom: 1.5pt solid #000; padding-bottom: 8mm; }
+  .card-heading h3 { font-size: 19pt; }
+  .card-tag, .card-tag.demo { color: #000; border-color: #000; }
+  .card-meta { display: grid; grid-template-columns: 1fr 1fr; margin: 5mm 0; gap: 1mm 8mm; }
+  .card-figure { margin: 4mm auto; max-width: 140mm; break-inside: avoid; }
+  .card-figure .window-diagram { max-height: 65mm; }
+  .card-figure .legend { margin: 2mm 0; }
+  .card-figure figcaption { margin-top: 2mm; }
+  .window-diagram { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .window-diagram .pane-fill { fill: #fff; }
+  .window-diagram .region-outline, .window-diagram .hatch-line { stroke: #000; }
+  .window-diagram .region-fill { fill: #fff; }
+  .window-diagram text { fill: #000; }
+  .hatch-key { background: repeating-linear-gradient(135deg, #fff 0 4px, #000 4px 5px); print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .card-region { padding: 3mm 0; break-inside: auto; }
+  .card-region h4 { break-after: avoid; font-size: 10pt; }
+  .card-region p, .card-notes { orphans: 3; widows: 3; }
+  .card-checks { margin-top: 4mm; padding: 3mm; break-inside: avoid; border: 1pt solid #777; }
+  .card-disclaimer { margin-top: 4mm; padding-top: 3mm; break-inside: avoid; }
+  .card-source a { text-decoration: none; }
+  .card-source a::after { content: "（USGS 指南，链接保留于 PDF）"; }
+}
