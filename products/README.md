@@ -21,3 +21,14 @@ products/<name>/
 9. `hardcoded-path-scan/`：写死绝对路径的只读扫描，按文件分组列出。演示：[demo.py](./hardcoded-path-scan/demo.py)。
 10. `submodule-audit/`：跨仓库子模块健康只读审计，按严重程度排序。演示：[demo.py](./submodule-audit/demo.py)。
 11. `qq-persona-audit/`：QQ 拟人人设只读体检，含 SKILL.md、检查清单与审计脚本。演示：[demo.py](./qq-persona-audit/demo.py)。
+
+## 从独立仓库迁入的项目
+
+12. [`handoff-pack`](./handoff-pack/) 把已导出的编程助手会话整理成交接包，检查内容缺失和敏感信息。
+13. [`lecture-md-index`](./lecture-md-index/) 从视频字幕生成带时间戳的 Markdown 学习大纲。目前只有设计说明。
+14. [`glass-forest`](./glass-forest/) 《玻璃里的假森林》帮助志愿者检查窗户反光和防鸟撞贴纸的覆盖情况。
+15. [`agent-value`](./agent-value/) 按个人任务的成本、耗时和质量比较模型与使用方式。
+16. [`codex-clone-launcher`](./codex-clone-launcher/) 为多个 Codex Desktop 实例创建独立的配置和数据目录。
+17. [`codex-reconnecting-troubleshooting`](./codex-reconnecting-troubleshooting/) 排查 Windows 上 Codex Desktop 在代理或 VPN 环境下反复重连的问题。
+
+使用时请先进入对应的产品目录。原文档中的旧仓库地址已停用，历史版本见 [Releases](https://github.com/yq6666-66/idea-products/releases)，标签以产品名开头。各项目保留自己的许可证和构建说明。

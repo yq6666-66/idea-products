@@ -29,6 +29,17 @@
 10. [`submodule-audit`](./products/submodule-audit/)：扫一个根目录下所有本地 git 仓库，逐个回答子模块健不健康（未初始化、提交不一致、合并冲突、URL 漂移、嵌套漏初始化、远端不存在的提交、远端不可达），只读报告，不 init、不 update。演示：[demo.py](./products/submodule-audit/demo.py)。
 11. [`qq-persona-audit`](./products/qq-persona-audit/)：给 LangBot / NapCat 机器人的整套人设配置做只读体检，查 AI 腔、碎话短句、quote 回复、美咲句长、唱歌点歌接线、模型参数，再拿 5 条模拟群聊消息跑一遍，按严重程度排序出哪条最露馅。演示：[demo.py](./products/qq-persona-audit/demo.py)。
 
+## 从独立仓库迁入的项目
+
+12. [`handoff-pack`](./products/handoff-pack/) 把已导出的编程助手会话整理成交接包，检查内容缺失和敏感信息。
+13. [`lecture-md-index`](./products/lecture-md-index/) 从视频字幕生成带时间戳的 Markdown 学习大纲。目前只有设计说明。
+14. [`glass-forest`](./products/glass-forest/) 《玻璃里的假森林》帮助志愿者检查窗户反光和防鸟撞贴纸的覆盖情况。
+15. [`agent-value`](./products/agent-value/) 按个人任务的成本、耗时和质量比较模型与使用方式。
+16. [`codex-clone-launcher`](./products/codex-clone-launcher/) 为多个 Codex Desktop 实例创建独立的配置和数据目录。
+17. [`codex-reconnecting-troubleshooting`](./products/codex-reconnecting-troubleshooting/) 排查 Windows 上 Codex Desktop 在代理或 VPN 环境下反复重连的问题。
+
+使用时请先进入对应的产品目录。原文档中的旧仓库地址已停用，历史版本见 [Releases](https://github.com/yq6666-66/idea-products/releases)，标签以产品名开头。各项目保留自己的许可证和构建说明。
+
 ## 许可
 
 MIT。详见 [LICENSE](./LICENSE)。

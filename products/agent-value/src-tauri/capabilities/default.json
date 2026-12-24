@@ -1,0 +1,17 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Default capability for the main window.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "allow-core-version",
+    "allow-demo-example6-layer",
+    "allow-store",
+    "allow-window-chrome",
+    "allow-elicit",
+    "allow-window-result",
+    "allow-sensitivity",
+    "allow-probe-panel"
+  ]
+}

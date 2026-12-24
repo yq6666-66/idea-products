@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "handoff-pack"
+version = "2.0.0"
+description = "Local deterministic cross-coding-assistant session handoff pack generator and checker."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+handoff-pack = "handoff_pack.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

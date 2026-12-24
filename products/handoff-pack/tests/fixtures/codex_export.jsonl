@@ -1,0 +1,5 @@
+{"type": "system", "content": "You are a coding assistant."}
+{"timestamp": "2026-12-11T10:00:00Z", "message": {"role": "user", "content": [{"type": "input_text", "text": "实现一个本地 SQLite 缓存层，要求支持 TTL 过期清理和并发安全。"}]}}
+{"timestamp": "2026-12-11T10:01:00Z", "message": {"role": "assistant", "content": [{"type": "output_text", "text": "好的，我将使用 WAL 模式与 threading.Lock 设计 CacheStore，先建表 schema。"}]}}
+{"timestamp": "2026-12-11T10:05:00Z", "payload": {"role": "user", "content": "补充批量写入接口 put_many，要求单事务原子提交。"}}
+{"timestamp": "2026-12-11T10:06:00Z", "payload": {"role": "assistant", "content": "已实现 put_many，使用 with self._conn: 包裹 executemany，异常时自动回滚。"}}

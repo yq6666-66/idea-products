@@ -1,0 +1,14 @@
+{
+  "name": "glass-forest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "玻璃里的假森林 · 单窗防鸟撞复查工具",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "build": "node tools/build.mjs",
+    "preview": "node tools/serve.mjs --dist",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

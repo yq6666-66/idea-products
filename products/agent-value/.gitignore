@@ -1,0 +1,30 @@
+# Secrets: real values live only in .env (never committed). See .env.example.
+.env
+.env.*
+!.env.example
+
+# Rust
+target/
+**/target/
+
+# Node / web
+node_modules/
+**/node_modules/
+web/dist/
+*.tsbuildinfo
+
+# Tauri generated
+src-tauri/gen/
+
+# Local data (SQLite files are user data, never committed)
+*.sqlite
+*.sqlite3
+*.db
+# Checked-in schema fixture for the store migration test (no user data).
+!crates/agent-value-store/tests/fixtures/schema-v3.sqlite
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
