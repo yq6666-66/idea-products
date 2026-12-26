@@ -25,8 +25,8 @@
 打开 PowerShell，复制下面三行：
 
 ```powershell
-git clone https://github.com/yq6666-66/codex-reconnecting-troubleshooting.git
-cd codex-reconnecting-troubleshooting
+git clone https://github.com/yq6666-66/idea-products.git
+cd idea-products/products/codex-reconnecting-troubleshooting
 powershell -ExecutionPolicy Bypass -File .\scripts\fix-codex-reconnecting.ps1
 ```
 
@@ -34,11 +34,11 @@ powershell -ExecutionPolicy Bypass -File .\scripts\fix-codex-reconnecting.ps1
 
 ## 方法 B：你不会用 Git
 
-1. 打开这个页面：<https://github.com/yq6666-66/codex-reconnecting-troubleshooting>
+1. 打开这个页面：<https://github.com/yq6666-66/idea-products>
 2. 点击绿色 `Code` 按钮。
 3. 点击 `Download ZIP`。
 4. 解压 ZIP 文件。
-5. 进入解压后的文件夹。
+5. 进入解压目录中的 `products/codex-reconnecting-troubleshooting`。
 6. 在文件夹空白处右键，选择“在终端中打开”或“在 PowerShell 中打开”。
 7. 运行：
 

@@ -211,6 +211,7 @@ class ScanTests(unittest.TestCase):
         self.assertIn("快照路径不允许符号链接", proc.stderr)
         self.assertNotIn("满足", proc.stdout)
 
+    @unittest.skipUnless(hasattr(os, "geteuid"), "requires os.geteuid")
     def test_unreadable_directory_is_an_input_error(self) -> None:
         if os.geteuid() == 0:
             self.skipTest("root can read mode 000 directories")

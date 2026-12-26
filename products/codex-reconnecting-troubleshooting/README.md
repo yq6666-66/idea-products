@@ -11,8 +11,8 @@ Windows 上 Codex Desktop 反复显示 `Reconnecting` 的排障和修复指南�
 会用 Git：
 
 ```powershell
-git clone https://github.com/yq6666-66/codex-reconnecting-troubleshooting.git
-cd codex-reconnecting-troubleshooting
+git clone https://github.com/yq6666-66/idea-products.git
+cd idea-products/products/codex-reconnecting-troubleshooting
 ```
 
 不会用 Git：

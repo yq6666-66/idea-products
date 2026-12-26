@@ -79,6 +79,7 @@ class ReviewInputTests(unittest.TestCase):
                 self.assertNotIn("满足", proc.stdout)
                 self.assertIn("样本封装", proc.stderr)
 
+    @unittest.skipUnless(hasattr(os, "geteuid"), "requires os.geteuid")
     def test_nested_unreadable_directory_is_not_a_pass(self) -> None:
         if os.geteuid() == 0:
             self.skipTest("root can read mode 000 directories")
@@ -114,6 +115,7 @@ class ReviewInputTests(unittest.TestCase):
         self.assertIn("过大", proc.stderr)
         self.assertNotIn("满足", proc.stdout)
 
+    @unittest.skipUnless(hasattr(os, "mkfifo"), "requires os.mkfifo")
     def test_fifo_skill_and_snapshot_do_not_hang(self) -> None:
         base = Path(tempfile.mkdtemp(prefix="sdg-fifo-"))
         skill = base / "fifo-skill"

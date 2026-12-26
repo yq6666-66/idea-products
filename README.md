@@ -23,6 +23,7 @@
 | [dep-scan](products/dep-scan/README.md) | 核对依赖版本和已知漏洞，生成升级清单 |
 | [port-check](products/port-check/README.md) | 查看谁在占用端口以及进程如何启动 |
 | [log-slimmer](products/log-slimmer/README.md) | 按大小检查日志，预览归档范围并保留原文件 |
+| [dev-helpers](products/dev-helpers/README.md) | 原型合集，保留日志、依赖和端口检查的早期实现。日常使用建议选上方独立工具 |
 | [codex-reconnecting-troubleshooting](products/codex-reconnecting-troubleshooting/README.md) | 排查 Windows 上 Codex Desktop 反复重连的问题 |
 
 ## AI 助手与协作
@@ -30,6 +31,7 @@
 | 项目 | 用途 |
 | --- | --- |
 | [handoff-pack](products/handoff-pack/README.md) | 整理编程助手会话，检查交接包是否缺轮次或包含敏感信息 |
+| [skill-deps-gate](products/skill-deps-gate/README.md) | 根据离线快照检查技能声明的工具和服务器依赖（MVP） |
 | [mcp-tool-drift](products/mcp-tool-drift/README.md) | 比较不同客户端的 MCP 工具快照，识别工具增删和参数变化 |
 | [agent-value](products/agent-value/README.zh-CN.md) | 按个人任务的成本、耗时和质量比较模型与调用方式 |
 | [codex-clone-launcher](products/codex-clone-launcher/README.zh-CN.md) | 为多个 Codex Desktop 实例创建独立的数据目录 |
@@ -60,7 +62,7 @@ cd idea-products/products/port-check
 python port-check.py --help
 ```
 
-[历史发行版](https://github.com/yq6666-66/idea-products/releases) 按产品名区分，例如 `docxtpl-lint/v2.0.1`。迁入前的标签和归档分支保留原仓库目录结构。
+[历史发行版](https://github.com/yq6666-66/idea-products/releases) 按产品名区分，例如 `docxtpl-lint/v2.0.1`。迁入前的标签保留原仓库目录结构，归档分支已合入主线。
 
 ## 维护与许可
 
