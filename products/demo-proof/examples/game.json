@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "project_id": "orbital-run",
+  "name": "轨道救援 / Orbital Rescue",
+  "target_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "environment": "原创模拟证据 / Synthetic evidence; no Unity run",
+  "evidence": [
+    {
+      "id": "screen",
+      "kind": "image",
+      "file": "game.png",
+      "caption": "计分面板 / Scoreboard",
+      "declared_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sha256": ""
+    },
+    {
+      "id": "clip",
+      "kind": "video",
+      "file": "game.webm",
+      "caption": "模拟录像 / Synthetic clip",
+      "declared_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sha256": ""
+    },
+    {
+      "id": "timing",
+      "kind": "log",
+      "file": "game.txt",
+      "caption": "计时样例 / Timing sample",
+      "declared_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sha256": ""
+    }
+  ],
+  "checks": [
+    {
+      "id": "score",
+      "title": "得分反馈 / Score feedback",
+      "method": "manual",
+      "declared_result": "pass",
+      "evidence_ids": [
+        "screen",
+        "clip"
+      ],
+      "expected": "计分条更新 / Score updates",
+      "observed": "示例中更新 / Updated in fixture"
+    },
+    {
+      "id": "time",
+      "title": "计时记录 / Timing log",
+      "method": "manual",
+      "declared_result": "pass",
+      "evidence_ids": [
+        "timing"
+      ],
+      "expected": "包含计时 / Timing present",
+      "observed": "含两条记录 / Two events"
+    },
+    {
+      "id": "mobile",
+      "title": "手机操作 / Mobile controls",
+      "method": "manual",
+      "declared_result": "unverified",
+      "evidence_ids": [],
+      "expected": "触控可用 / Touch input works",
+      "observed": "未操作 / Not exercised"
+    }
+  ]
+}

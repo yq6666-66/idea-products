@@ -1,0 +1,95 @@
+name: CI
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 3 * * 1"  # weekly: catch docxtpl upstream changes
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.10", "3.11", "3.12", "3.13"]
+        include:
+          - os: windows-latest
+            python: "3.12"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q
+  docxtpl-upstream:
+    # Ground truth against the newest docxtpl release and upstream master.
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    strategy:
+      matrix:
+        docxtpl: ["docxtpl", "git+https://github.com/elapouya/python-docx-template.git"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]" && pip install --upgrade "${{ matrix.docxtpl }}"
+      - run: pytest -q tests/test_docxtpl_behaviour.py tests/test_v13.py tests/test_v14.py
+  benchmark:
+    # 0 false positives on python-docx-template's own test templates (benchmark/expected.json).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -e .[render]
+      - run: git clone --depth 1 https://github.com/elapouya/python-docx-template /tmp/docxtpl
+      - run: python scripts/benchmark.py /tmp/docxtpl/tests/templates --json benchmark-result.json
+      - run: cat benchmark-result.json >> "$GITHUB_STEP_SUMMARY"
+        if: always()
+  playground:
+    # The wheel must keep working inside Pyodide (browser playground).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - run: pip install build && python -m build --wheel && pip install dist/*.whl && bash scripts/build_site.sh
+      - run: npm install --no-save pyodide@314.0.7 && node scripts/pyodide_smoke.mjs _site
+  action:
+    # Dogfood the composite action on the bundled examples (path with a space included).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: mkdir -p "tmp dir" && cp examples/clean.docx "tmp dir/clean copy.docx"
+      - uses: ./
+        with:
+          files: |
+            examples/clean.docx
+            tmp dir/*.docx
+      # failing templates: summary, SARIF and annotated copies; the step must fail
+      - id: bad
+        continue-on-error: true
+        uses: ./
+        with:
+          files: examples/issue*.docx
+          sarif: docxtpl-lint.sarif
+          annotate: "true"
+      - run: |
+          test "${{ steps.bad.outcome }}" = "failure"
+          python -c "import json; r=json.load(open('docxtpl-lint.sarif'))['runs'][0]['results']; assert r and all('partialFingerprints' in x for x in r)"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install build twine && python -m build && twine check dist/*

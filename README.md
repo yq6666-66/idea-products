@@ -40,6 +40,9 @@
 
 18. [`docfit-guard`](./products/docfit-guard/)：压小不压糊，离线 JPG/PNG 材料压缩验收与关键区域 OCR、人审双闸门，支持中英文、十份材料批量、匿名报告。演示：[185秒实际操作](./products/docfit-guard/docs/qa/demo.mp4)；[R3 验收矩阵](./products/docfit-guard/docs/qa/round2/MATRIX.md)。
 
+19. [`demo-proof`](./products/demo-proof/) 演示验收卡，记录演示证据并生成可离线查看的中英文验收报告。
+20. [`docxtpl-lint`](./products/docxtpl-lint/) 检查 Word 模板中的标签和数据匹配问题，定位到段落或表格单元格。旧版 Pages 试用链接和 Action 地址已停用。
+
 使用时请先进入对应的产品目录。原文档中的旧仓库地址已停用，历史版本见 [Releases](https://github.com/yq6666-66/idea-products/releases)，标签以产品名开头。各项目保留自己的许可证和构建说明。
 
 ## 许可

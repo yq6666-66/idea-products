@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "project_id": "lamp-web",
+  "name": "桌灯预约 / Desk Lamp Booking",
+  "target_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "environment": "原创 Web 报告夹具 / Synthetic web report fixture",
+  "evidence": [
+    {
+      "id": "screen",
+      "kind": "image",
+      "file": "web-old.png",
+      "caption": "旧界面 / Old UI",
+      "declared_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sha256": ""
+    },
+    {
+      "id": "log",
+      "kind": "log",
+      "file": "web-old.txt",
+      "caption": "回归记录 / Regression log",
+      "declared_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sha256": ""
+    }
+  ],
+  "checks": [
+    {
+      "id": "submit",
+      "title": "提交反馈 / Submit feedback",
+      "method": "automated",
+      "declared_result": "fail",
+      "evidence_ids": [
+        "screen",
+        "log"
+      ],
+      "expected": "可见提示 / Visible banner",
+      "observed": "缺失 / Missing"
+    },
+    {
+      "id": "layout",
+      "title": "桌面布局 / Desktop layout",
+      "method": "manual",
+      "declared_result": "pass",
+      "evidence_ids": [
+        "screen"
+      ],
+      "expected": "正常显示 / Readable",
+      "observed": "正常 / Readable"
+    },
+    {
+      "id": "legacy",
+      "title": "旧按钮 / Old button",
+      "method": "manual",
+      "declared_result": "unverified",
+      "evidence_ids": [],
+      "expected": "保留 / Present",
+      "observed": "未测 / Not exercised"
+    }
+  ]
+}

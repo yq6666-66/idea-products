@@ -31,4 +31,7 @@ products/<name>/
 16. [`codex-clone-launcher`](./codex-clone-launcher/) 为多个 Codex Desktop 实例创建独立的配置和数据目录。
 17. [`codex-reconnecting-troubleshooting`](./codex-reconnecting-troubleshooting/) 排查 Windows 上 Codex Desktop 在代理或 VPN 环境下反复重连的问题。
 
+19. [`demo-proof`](./demo-proof/) 演示验收卡，记录演示证据并生成可离线查看的中英文验收报告。
+20. [`docxtpl-lint`](./docxtpl-lint/) 检查 Word 模板中的标签和数据匹配问题，定位到段落或表格单元格。旧版 Pages 试用链接和 Action 地址已停用。
+
 使用时请先进入对应的产品目录。原文档中的旧仓库地址已停用，历史版本见 [Releases](https://github.com/yq6666-66/idea-products/releases)，标签以产品名开头。各项目保留自己的许可证和构建说明。

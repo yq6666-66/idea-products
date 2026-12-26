@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "project_id": "lamp-web",
+  "name": "桌灯预约 / Desk Lamp Booking",
+  "target_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "environment": "原创 Web 报告夹具 / Synthetic web report fixture",
+  "evidence": [
+    {
+      "id": "screen",
+      "kind": "image",
+      "file": "web-new.png",
+      "caption": "新版界面 / New UI",
+      "declared_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sha256": ""
+    },
+    {
+      "id": "log",
+      "kind": "log",
+      "file": "web-new.txt",
+      "caption": "回归记录 / Regression log",
+      "declared_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sha256": ""
+    }
+  ],
+  "checks": [
+    {
+      "id": "submit",
+      "title": "提交反馈 / Submit feedback",
+      "method": "automated",
+      "declared_result": "pass",
+      "evidence_ids": [
+        "screen",
+        "log"
+      ],
+      "expected": "可见提示 / Visible banner",
+      "observed": "已出现 / Visible"
+    },
+    {
+      "id": "layout",
+      "title": "桌面布局 / Desktop layout",
+      "method": "manual",
+      "declared_result": "pass",
+      "evidence_ids": [
+        "screen"
+      ],
+      "expected": "正常显示 / Readable",
+      "observed": "正常 / Readable"
+    },
+    {
+      "id": "keys",
+      "title": "键盘操作 / Keyboard navigation",
+      "method": "manual",
+      "declared_result": "unverified",
+      "evidence_ids": [],
+      "expected": "键盘可操作 / Operable by keyboard",
+      "observed": "未测 / Not exercised"
+    }
+  ]
+}
