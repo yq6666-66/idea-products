@@ -1,0 +1,91 @@
+[
+  {
+    "id": "R06/ENC04",
+    "status": "PASS",
+    "details": "fault injected PNG return for requested JPEG rejected"
+  },
+  {
+    "id": "ST03",
+    "status": "PASS",
+    "details": {
+      "ms": 15610.139267,
+      "workers": {
+        "created": 1,
+        "terminated": 1,
+        "active": 0
+      },
+      "status": "UNKNOWN"
+    }
+  },
+  {
+    "id": "E207",
+    "status": "PASS",
+    "details": {
+      "tabSteps": 43,
+      "bytes": 15845,
+      "scope": "native file chooser selection supplied by fixture API; remaining operations keyboard-only"
+    }
+  },
+  {
+    "id": "OCR05/OCR08",
+    "status": "PASS",
+    "details": "reference one digit missing, OCR actual differs; same wrong reference is not automatically corrected"
+  },
+  {
+    "id": "ENC01/ENC03/ENC05/ENC06/ENC07",
+    "status": "PASS",
+    "details": {
+      "sourceHash": "6c52addbc91bd2de422cf4e286719a31b9bf388e1b673536e743948b041582a8",
+      "candidates": [
+        {
+          "actualBytes": 15845,
+          "dims": [
+            1000,
+            600
+          ],
+          "sha": "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba"
+        },
+        {
+          "actualBytes": 11721,
+          "dims": [
+            1000,
+            600
+          ],
+          "sha": "66f3bde22bdf40e5e153ea26c39a5ecc640015a452252ea09f96dba8e1a79c7a"
+        },
+        {
+          "actualBytes": 9862,
+          "dims": [
+            1000,
+            600
+          ],
+          "sha": "3d5c4df506fe6b6e5f59b031631f8009a476cafa9ea848fd31a556279adcec57"
+        },
+        {
+          "actualBytes": 8824,
+          "dims": [
+            1000,
+            600
+          ],
+          "sha": "2c5e60179a729db896fbeed5478f971fa8fd26cfb40e62c1c9174fd370b04c94"
+        },
+        {
+          "actualBytes": 12306,
+          "dims": [
+            850,
+            510
+          ],
+          "sha": "d8a174c9115b99ef209f64ca361f2337a944e30b6bb628621b652c8d7f832e2c"
+        },
+        {
+          "actualBytes": 8741,
+          "dims": [
+            850,
+            510
+          ],
+          "sha": "032c6722e3e7261e2daeb8f04d4e51ad021f742786a9ed40dea4d4e2c7cd2d3a"
+        }
+      ]
+    }
+  }
+]

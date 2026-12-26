@@ -1,0 +1,436 @@
+[
+  {
+    "id": "IN01",
+    "plan": "有效 JPG 和 PNG",
+    "expected": "实际类型/像素/字节与解码一致",
+    "status": "PASS",
+    "evidence": "browser.json IN01；实际 JPEG/PNG 各一，1000×600，显示 21956/10047 B"
+  },
+  {
+    "id": "IN02",
+    "plan": "扩展名与签名不符",
+    "expected": "拒绝/明确纠正格式而非伪装",
+    "status": "PASS",
+    "evidence": "browser.json IN02；PNG 改名 jpg 拒绝 E_BAD_FORMAT"
+  },
+  {
+    "id": "IN03",
+    "plan": "截断/损坏",
+    "expected": "显示解码失败、无候选",
+    "status": "PASS",
+    "evidence": "browser.json IN03；真实截断 JPEG 拒绝 E_DECODE"
+  },
+  {
+    "id": "IN04",
+    "plan": "0 B",
+    "expected": "拒绝",
+    "status": "PASS",
+    "evidence": "browser.json IN04；0B 拒绝"
+  },
+  {
+    "id": "IN05",
+    "plan": "超文件字节上限",
+    "expected": "早期拒绝",
+    "status": "PASS",
+    "evidence": "browser.json IN05；30MiB+1 实际 Blob 拒绝，未加入任务"
+  },
+  {
+    "id": "IN06",
+    "plan": "声称超 30MP 的头部",
+    "expected": "挡在完整解码前",
+    "status": "PASS",
+    "evidence": "browser.json IN06；100000×100000 PNG 头提前拒绝 E_LIMIT"
+  },
+  {
+    "id": "IN07",
+    "plan": "APNG/多帧",
+    "expected": "首版拒绝",
+    "status": "PASS",
+    "evidence": "browser.json IN07；PIL 真实双帧 APNG 拒绝"
+  },
+  {
+    "id": "IN08",
+    "plan": "非支持格式伪装",
+    "expected": "拒绝且不执行内容",
+    "status": "PASS",
+    "evidence": "browser.json IN08；带 script 的 SVG 假 JPEG 被拒绝，非执行"
+  },
+  {
+    "id": "R01",
+    "plan": "200 KB vs 200 KiB",
+    "expected": "200000/204800 B",
+    "status": "PASS",
+    "evidence": "browser.json R01；UI 200000 / 204800 B"
+  },
+  {
+    "id": "R02",
+    "plan": "输出恰好上限",
+    "expected": "PASS",
+    "status": "PASS",
+    "evidence": "domain.log max exact；整数等于上限通过"
+  },
+  {
+    "id": "R03",
+    "plan": "上限+1",
+    "expected": "FAIL",
+    "status": "PASS",
+    "evidence": "domain.log max+1 fails；多一字节拒绝"
+  },
+  {
+    "id": "R04",
+    "plan": "宽高范围边界",
+    "expected": "精确比较",
+    "status": "PASS",
+    "evidence": "domain.log both dimension boundaries inclusive；四个越界反例及边界"
+  },
+  {
+    "id": "R05",
+    "plan": "min>max/无效上限",
+    "expected": "选项错误，运行禁用",
+    "status": "PASS",
+    "evidence": "baseline-r2.json 失败；browser.json R05修复后矛盾规则禁用及即时提醒"
+  },
+  {
+    "id": "R06",
+    "plan": "仅 JPEG 却返回 PNG",
+    "expected": "FAIL，不改后缀冒充",
+    "status": "PASS",
+    "evidence": "extra.json R06/ENC04；运行时强制 PNG fallback，候选为 0"
+  },
+  {
+    "id": "R07",
+    "plan": "固定尺寸不同比例",
+    "expected": "冲突提示或无可行方案",
+    "status": "PASS",
+    "evidence": "domain.log impossible dims；精确非同比例 100×100 对 1000×500 无候选"
+  },
+  {
+    "id": "R08",
+    "plan": "透明 PNG→JPEG",
+    "expected": "未明确底色不给通过",
+    "status": "PASS",
+    "evidence": "browser.json R08；实际带透明像素 PNG 未许可拒绝，许可后生成"
+  },
+  {
+    "id": "ENC01",
+    "plan": "逐候选记录源哈希",
+    "expected": "全由原图产生",
+    "status": "PASS",
+    "evidence": "extra.json ENC01/03/05/06/07；六个实际候选 SHA；代码审查 generate 唯一原图 bitmap、候选 sourceHash，domain.log source stale"
+  },
+  {
+    "id": "ENC02",
+    "plan": "EXIF 6/8",
+    "expected": "方向只规范化一次，输出存储像素一致",
+    "status": "PASS",
+    "evidence": "browser.json ENC02/ROI03；EXIF 6、8 实际源方向正常化且下载重解码1000×600"
+  },
+  {
+    "id": "ENC03",
+    "plan": "横竖图等比缩放",
+    "expected": "至多整数像素舍入误差",
+    "status": "PASS",
+    "evidence": "extra.json ENC01/03/05/06/07；六实际文件含1000×600、850×510，比例误差阈值内"
+  },
+  {
+    "id": "ENC04",
+    "plan": "编码回退 MIME",
+    "expected": "签名检测而非信任请求",
+    "status": "PASS",
+    "evidence": "extra.json R06/ENC04；改变 canvas 返回 MIME，签名判定拒绝"
+  },
+  {
+    "id": "ENC05",
+    "plan": "重解码输出",
+    "expected": "真实尺寸验证",
+    "status": "PASS",
+    "evidence": "extra.json ENC01/03/05/06/07；6/6下载文件二次 decode"
+  },
+  {
+    "id": "ENC06",
+    "plan": "Blob 字节测量",
+    "expected": "明确实际字节、不使用估算",
+    "status": "PASS",
+    "evidence": "extra.json ENC01/03/05/06/07；6/6文件字节与UI整数完全一致"
+  },
+  {
+    "id": "ENC07",
+    "plan": "同源压缩多次",
+    "expected": "原文件 SHA 不变",
+    "status": "PASS",
+    "evidence": "extra.json ENC01/03/05/06/07；原 SHA 6c52addb... 保持不变；holdout 20/20"
+  },
+  {
+    "id": "ENC08",
+    "plan": "非单调/预算截断",
+    "expected": "显示已试次数，不断言全局无解",
+    "status": "PASS",
+    "evidence": "domain.log grid bounded + core-e2e.log impossible limit，UI明确有限搜索未找到"
+  },
+  {
+    "id": "ROI01",
+    "plan": "缩放/窗口变更",
+    "expected": "归一化区域不变",
+    "status": "PASS",
+    "evidence": "browser.json ROI01；实际2×缩放和窗口900×700后数值不变"
+  },
+  {
+    "id": "ROI02",
+    "plan": "非整数比例",
+    "expected": "预期 floor/ceil 坐标",
+    "status": "PASS",
+    "evidence": "domain.log integer crop；实际JS floor/ceil浮点边界，见测试"
+  },
+  {
+    "id": "ROI03",
+    "plan": "旋转源图",
+    "expected": "区域对应真实原/候选方向",
+    "status": "PASS",
+    "evidence": "browser.json ENC02/ROI03；两种EXIF方向源真值EXACT且下载方向正确"
+  },
+  {
+    "id": "ROI04",
+    "plan": "贴边/最小区域",
+    "expected": "夹紧或提示太小",
+    "status": "PASS",
+    "evidence": "domain.log edge clipping + browser.json ROI04/ROI05；过小块 UNKNOWN，禁止下载"
+  },
+  {
+    "id": "ROI05",
+    "plan": "空/越界框",
+    "expected": "拒绝保存",
+    "status": "PASS",
+    "evidence": "browser.json ROI04/ROI05；空框/越界框阻止运行"
+  },
+  {
+    "id": "ROI06",
+    "plan": "OCR 原图建议错误",
+    "expected": "用户确认参考后才可运行",
+    "status": "PASS",
+    "evidence": "browser.json ROI06/ST05/OUT04；真实 OCR建议后未经人确认不能生成；domain.log no source confirmation"
+  },
+  {
+    "id": "ROI07",
+    "plan": "修改参考/区域",
+    "expected": "旧候选审批失效",
+    "status": "PASS",
+    "evidence": "browser.json ROI06/ST05/OUT04；编辑或切换撤销审批"
+  },
+  {
+    "id": "OCR01",
+    "plan": "真实中文区域",
+    "expected": "用固定真值核对，不以 OCR 自己作标签",
+    "status": "PASS",
+    "evidence": "holdout-regression.json、holdout/results.json；12张中文/混排中9张至少一EXACT；不称全部识别正确"
+  },
+  {
+    "id": "OCR02",
+    "plan": "英文区域",
+    "expected": "匹配并标证据",
+    "status": "PASS",
+    "evidence": "core-e2e.log M0真实英文字串并实际下载；holdout英文/数字5/8至少一EXACT"
+  },
+  {
+    "id": "OCR03",
+    "plan": "000123",
+    "expected": "前导零不能丢",
+    "status": "PASS",
+    "evidence": "core-e2e.log CODE 000123，实际保留前导0；domain.log"
+  },
+  {
+    "id": "OCR04",
+    "plan": "O/0 I/1",
+    "expected": "不自动混同",
+    "status": "PASS",
+    "evidence": "domain.log strict preserves O and 0、holdout真实混淆例12/13 fail-closed"
+  },
+  {
+    "id": "OCR05",
+    "plan": "缺一个字符",
+    "expected": "DIFF",
+    "status": "PASS",
+    "evidence": "domain.log OCR05 + extra.json OCR05/OCR08；实OCR参考少一位 DIFF"
+  },
+  {
+    "id": "OCR06",
+    "plan": "字词低置信或输出缺置信",
+    "expected": "UNKNOWN",
+    "status": "PASS",
+    "evidence": "core-e2e.log 中文样本置信18.0 UNKNOWN；domain.log missing/low confidence"
+  },
+  {
+    "id": "OCR07",
+    "plan": "模型缺失/OCR 超时",
+    "expected": "UNKNOWN，不能通过",
+    "status": "PASS",
+    "evidence": "baseline-r2.json 模型缺失卡住，browser.json OCR07/ST07 修复后拦截模型 UNKNOWN，恢复后 EXACT；extra ST03"
+  },
+  {
+    "id": "OCR08",
+    "plan": "两张都被 OCR 同样误识别",
+    "expected": "与确认真值仍不匹配，人眼关卡独立",
+    "status": "PASS",
+    "evidence": "domain.log OCR08 以显式独立真值模拟原图和候选相同误识别，仍DIFF；extra 实OCR错真值拒绝"
+  },
+  {
+    "id": "ST01",
+    "plan": "无通过候选",
+    "expected": "有限尝试已结束并注明",
+    "status": "PASS",
+    "evidence": "core-e2e.log 1B不可能限制不输出；domain.log bounded grid"
+  },
+  {
+    "id": "ST02",
+    "plan": "运行中取消",
+    "expected": "旧进度/审批无更新",
+    "status": "PASS",
+    "evidence": "browser.json E204/ST02/ST04；真实 Worker 活跃时取消，批次中取消不导出"
+  },
+  {
+    "id": "ST03",
+    "plan": "Worker 卡死",
+    "expected": "超时终止并释放，可重试",
+    "status": "PASS",
+    "evidence": "extra.json ST03；故障注入吞 Worker load 消息，15.61s结束且1创建/1终止/0活跃，UNKNOWN；识别阶段45s故障注入亦通过；recognition-timeout.json: 实际模型初始化完成后吞识别请求，45.925s UNKNOWN，实际 Worker 1/1 终止；恢复第二次任务 EXACT94.0，2/2终止、0活跃；人工复核前下载仍禁用。"
+  },
+  {
+    "id": "ST04",
+    "plan": "旧 runId 迟到",
+    "expected": "被拒绝",
+    "status": "PASS",
+    "evidence": "browser.json E204/ST02/ST04 取消后继续新任务，8个正确选项、无过期数据；domain.log run stale"
+  },
+  {
+    "id": "ST05",
+    "plan": "改规则后点击旧下载",
+    "expected": "禁用",
+    "status": "PASS",
+    "evidence": "browser.json ROI06/ST05/OUT04 修改最大字节后审批 UI 清空；core-e2e negative"
+  },
+  {
+    "id": "ST06",
+    "plan": "重复点导出",
+    "expected": "不重复产生同任务导出或混乱状态",
+    "status": "PASS",
+    "evidence": "browser.json ST06 同一事件循环两次点击仅一个下载，非禁止有意后续重下载"
+  },
+  {
+    "id": "ST07",
+    "plan": "模型恢复后重试",
+    "expected": "新 runId，旧状态不冒用",
+    "status": "PASS",
+    "evidence": "browser.json OCR07/ST07 模型失败后恢复真实OCR，2创建/2终止/0活跃"
+  },
+  {
+    "id": "OUT01",
+    "plan": "硬失败即使 OCR 一致",
+    "expected": "无验收下载",
+    "status": "PASS",
+    "evidence": "domain.log hard fail + browser.json R08 实际不许可无候选，编码 fallback 无候选"
+  },
+  {
+    "id": "OUT02",
+    "plan": "OCR EXACT 人工未确认",
+    "expected": "无验收下载",
+    "status": "PASS",
+    "evidence": "holdout/results.json 120/120 人工确认前禁用 + M0人工模拟门槛"
+  },
+  {
+    "id": "OUT03",
+    "plan": "OCR UNKNOWN/DIFF",
+    "expected": "无验收下载，即便用户尝试确认",
+    "status": "PASS",
+    "evidence": "core-e2e.log mismatch/中文UNKNOWN，browser模型缺失不能下载"
+  },
+  {
+    "id": "OUT04",
+    "plan": "切换候选/修改 ROI",
+    "expected": "确认不能转移",
+    "status": "PASS",
+    "evidence": "browser.json ROI06/ST05/OUT04 切换候选或编辑撤销人审"
+  },
+  {
+    "id": "OUT05",
+    "plan": "Blob/hash 不一致",
+    "expected": "阻断下载",
+    "status": "PASS",
+    "evidence": "browser.json OUT05 注入错误 digest，实际 E_HASH_MISMATCH 阻断"
+  },
+  {
+    "id": "OUT06",
+    "plan": "部分通过的批次",
+    "expected": "明示仅勾选合格项、同名安全消重",
+    "status": "PASS",
+    "evidence": "browser.json E204/ST02/ST04 10任务含失败取消，8个通过项唯一名实际ZIP，字节检查"
+  },
+  {
+    "id": "OUT07",
+    "plan": "导出失败匿名报告",
+    "expected": "不包含源文件名/文本/ROI 内容/文件指纹",
+    "status": "PASS",
+    "evidence": "browser.json E206/E208 / core-e2e.log report 检查，真实隐私字段无名称/文本/指纹"
+  },
+  {
+    "id": "E201",
+    "plan": "实际浏览器成功闭环",
+    "expected": "读取下载文件再核对硬规则与哈希",
+    "status": "PASS",
+    "evidence": "core-e2e.log 实际English导出83319 B；extra.json六下载重解码及哈希；R2独立中文真实下载"
+  },
+  {
+    "id": "E202",
+    "plan": "不可能/失败闭环",
+    "expected": "保留源、没有假成功",
+    "status": "PASS",
+    "evidence": "core-e2e.log 1B/Mismatch关闭通路，实际源哈希未变见extra/holdout"
+  },
+  {
+    "id": "E203",
+    "plan": "双语切换",
+    "expected": "无丢任务、界面标签/报告匹配",
+    "status": "PASS",
+    "evidence": "resources.json 两种语言HTML表头、JSON language/labels；语言切换任务保留"
+  },
+  {
+    "id": "E204",
+    "plan": "10 个文件批次",
+    "expected": "失败隔离、取消、资源回收和状态正确",
+    "status": "PASS",
+    "evidence": "browser.json 十件批次、8个通过，资源 resources.json 10/10 Worker终止、0URL残留；JS heap 5.37→10.70→4.20 MB（非整机RSS）"
+  },
+  {
+    "id": "E205",
+    "plan": "离线冷启动",
+    "expected": "真实 OCR，全部资源本地，无外网",
+    "status": "PASS",
+    "evidence": "core-e2e.log M0新浏览器context真实OCR，外网请求拦截且0非localhost；实际本地资源冷加载；物理断网未测"
+  },
+  {
+    "id": "E206",
+    "plan": "异常刷新/重启",
+    "expected": "无真实材料持久化残留，不宣称恢复会话",
+    "status": "PASS",
+    "evidence": "browser.json E206/E208；刷新前 Storage/IDB/Cache 皆空，刷新任务0；浏览器刷新而非物理机器异常断电"
+  },
+  {
+    "id": "E207",
+    "plan": "键盘操作/焦点",
+    "expected": "可独立完成标区/确认/导出",
+    "status": "PASS",
+    "evidence": "extra.json E207；实际43次Tab键切换/录入/确认/下载15845B；文件选择由fixture API提供，不称OS文件选择器或屏幕阅读器验收"
+  },
+  {
+    "id": "E208",
+    "plan": "恶意文件名和文字",
+    "expected": "不注入、归档名安全、隐私报告",
+    "status": "PASS",
+    "evidence": "browser.json E206/E208 恶意名称/参考实际React渲染不执行、报告脱敏；domain.log safe basename/reserved"
+  },
+  {
+    "id": "E209",
+    "plan": "解包到中文空格路径、端口冲突",
+    "expected": "可启动或明确阻塞，包清单正确",
+    "status": "PASS",
+    "evidence": "clean-runtime.log + port-conflict.log R3中文空格路径运行/21清单/端口冲突exit1；R2实际Windows中文空格路径CMD/端口冲突通过；R3实际Windows独立副本全部21清单验证后Edge真实OCR下载通过"
+  }
+]

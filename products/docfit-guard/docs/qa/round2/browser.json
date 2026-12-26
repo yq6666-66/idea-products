@@ -1,0 +1,174 @@
+[
+  {
+    "id": "IN01",
+    "status": "PASS",
+    "details": [
+      "normal.jpg\n1000×600 · 21,956 B\nREADY\n×",
+      "normal.png\n1000×600 · 10,047 B\nREADY\n×"
+    ]
+  },
+  {
+    "id": "IN02",
+    "status": "PASS",
+    "details": "Error: E_BAD_FORMAT"
+  },
+  {
+    "id": "IN03",
+    "status": "PASS",
+    "details": "Error: E_DECODE"
+  },
+  {
+    "id": "IN04",
+    "status": "PASS",
+    "details": "Error: E_LIMIT"
+  },
+  {
+    "id": "IN06",
+    "status": "PASS",
+    "details": "Error: E_LIMIT"
+  },
+  {
+    "id": "IN07",
+    "status": "PASS",
+    "details": "Error: E_UNSUPPORTED_FORMAT"
+  },
+  {
+    "id": "IN08",
+    "status": "PASS",
+    "details": "Error: E_BAD_FORMAT"
+  },
+  {
+    "id": "IN05",
+    "status": "PASS",
+    "details": "assertions satisfied"
+  },
+  {
+    "id": "R01",
+    "status": "PASS",
+    "details": "assertions satisfied"
+  },
+  {
+    "id": "R05",
+    "status": "PASS",
+    "details": "assertions satisfied"
+  },
+  {
+    "id": "R08",
+    "status": "PASS",
+    "details": "assertions satisfied"
+  },
+  {
+    "id": "ENC02/ROI03",
+    "status": "PASS",
+    "details": [
+      {
+        "orientation": 6,
+        "bytes": 15827,
+        "dims": [
+          1000,
+          600
+        ],
+        "hash": "4ee8ee3e31e24aabade751178da210949e27de9757eca661fccc41d23e68218d"
+      },
+      {
+        "orientation": 8,
+        "bytes": 15829,
+        "dims": [
+          1000,
+          600
+        ],
+        "hash": "57326ea93fdb39a140245091144e42f7bb10856b048d7aab9f18b596ca5dfd7f"
+      }
+    ]
+  },
+  {
+    "id": "ROI01",
+    "status": "PASS",
+    "details": "assertions satisfied"
+  },
+  {
+    "id": "ROI04/ROI05",
+    "status": "PASS",
+    "details": "assertions satisfied"
+  },
+  {
+    "id": "ROI06/ST05/OUT04",
+    "status": "PASS",
+    "details": "assertions satisfied"
+  },
+  {
+    "id": "OUT05",
+    "status": "PASS",
+    "details": "corrupted digest denied"
+  },
+  {
+    "id": "ST06",
+    "status": "PASS",
+    "details": {
+      "downloads": 1
+    }
+  },
+  {
+    "id": "OCR07/ST07",
+    "status": "PASS",
+    "details": {
+      "created": 2,
+      "terminated": 2,
+      "active": 0
+    }
+  },
+  {
+    "id": "E204/ST02/ST04",
+    "status": "PASS",
+    "details": {
+      "selected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "workers": {
+        "created": 10,
+        "terminated": 10,
+        "active": 0
+      },
+      "zipEntries": [
+        "same-checked.jpg",
+        "same-checked-2.jpg",
+        "same-checked-3.jpg",
+        "same-checked-4.jpg",
+        "same-checked-5.jpg",
+        "same-checked-6.jpg",
+        "same-checked-7.jpg",
+        "tenth-checked.jpg"
+      ],
+      "hashes": [
+        "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba",
+        "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba",
+        "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba",
+        "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba",
+        "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba",
+        "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba",
+        "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba",
+        "470be19f2f9eb991e8f9b126ae436aaf2561f0993fdc30aa0764fee101ba88ba"
+      ]
+    }
+  },
+  {
+    "id": "E206/E208",
+    "status": "PASS",
+    "details": {
+      "stores": {
+        "local": [],
+        "session": [],
+        "db": [],
+        "cache": []
+      },
+      "external": []
+    }
+  }
+]

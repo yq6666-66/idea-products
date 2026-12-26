@@ -1,0 +1,986 @@
+{
+  "manifest_sha": "50a61f1e9720754798153175d1eebb80736a932fe3466abcd2a04a4b7ee302b1",
+  "requests": [],
+  "result": [
+    {
+      "file": "holdout-01.png",
+      "kind": "clean",
+      "language": "chi_sim+eng",
+      "expected": "虚构材料甲",
+      "source_bytes": 697817,
+      "results": [
+        {
+          "candidate": "199,335 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "虚构材料甲\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "61,337 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "虚构材料甲\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "39,816 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "虚构材料甲\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,000 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "虚构材料甲\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "123,713 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 69.0",
+          "actual": "虚构材料甲\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "41,064 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 86.0",
+          "actual": "虚构材料甲\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 2139
+    },
+    {
+      "file": "holdout-02.jpg",
+      "kind": "clean",
+      "language": "chi_sim+eng",
+      "expected": "测试编号甲七",
+      "source_bytes": 146315,
+      "results": [
+        {
+          "candidate": "160,471 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 86.0",
+          "actual": "测试编号甲七\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "66,472 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 83.0",
+          "actual": "测试编号甲七\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "40,343 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 84.0",
+          "actual": "测试编号甲七\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,595 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 83.0",
+          "actual": "测试编号甲七\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "125,210 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 88.0",
+          "actual": "测试编号甲七\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "42,375 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "测试编号甲七\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1940
+    },
+    {
+      "file": "holdout-03.png",
+      "kind": "noise",
+      "language": "chi_sim+eng",
+      "expected": "练习文本乙",
+      "source_bytes": 1084383,
+      "results": [
+        {
+          "candidate": "178,325 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 77.0",
+          "actual": "练习文本乙\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "94,666 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 85.0",
+          "actual": "练习文本乙\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "60,694 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 88.0",
+          "actual": "练习文本乙\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "99,722 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 85.0",
+          "actual": "练习文本乙\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "55,419 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 84.0",
+          "actual": "练习文本乙\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "34,765 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 83.0",
+          "actual": "练习文本乙\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1774
+    },
+    {
+      "file": "holdout-04.jpg",
+      "kind": "noise",
+      "language": "chi_sim+eng",
+      "expected": "演示日期三月",
+      "source_bytes": 367031,
+      "results": [
+        {
+          "candidate": "161,944 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 95.0",
+          "actual": "演示日期三月\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "92,037 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 95.0",
+          "actual": "演示日期三月\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "59,472 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 94.0",
+          "actual": "演示日期三月\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "98,534 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "演示日期三月\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "54,636 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "演示日期三月\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "33,839 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "演示日期三月\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1543
+    },
+    {
+      "file": "holdout-05.jpg",
+      "kind": "mild",
+      "language": "chi_sim+eng",
+      "expected": "资料复核完成",
+      "source_bytes": 191140,
+      "results": [
+        {
+          "candidate": "89,191 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "资料复核完成\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "50,026 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "资料复核完成\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,251 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "资料复核完成\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "164,811 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 94.0",
+          "actual": "资料复核完成\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "60,735 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 93.0",
+          "actual": "资料复核完成\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,516 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "资料复核完成\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1731
+    },
+    {
+      "file": "holdout-06.jpg",
+      "kind": "rotate6",
+      "language": "chi_sim+eng",
+      "expected": "虚拟记录丙",
+      "source_bytes": 172227,
+      "results": [
+        {
+          "candidate": "192,943 B\n1200×850 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 93.0",
+          "actual": "虚拟记录两\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "81,478 B\n1200×850 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 91.0",
+          "actual": "虚拟记录两\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "42,911 B\n1200×850 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 92.0",
+          "actual": "虚拟记录两\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,475 B\n1200×850 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 90.0",
+          "actual": "虚拟记录两\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "144,003 B\n1020×723 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 93.0",
+          "actual": "虚拟记录两\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "49,459 B\n1020×723 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 91.0",
+          "actual": "虚拟记录两\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1835
+    },
+    {
+      "file": "holdout-07.png",
+      "kind": "lowcontrast",
+      "language": "chi_sim+eng",
+      "expected": "练习文字丁",
+      "source_bytes": 1005915,
+      "results": [
+        {
+          "candidate": "132,536 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 81.0",
+          "actual": "练习文字丁\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "70,634 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 86.0",
+          "actual": "练习文字丁\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "42,648 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 90.0",
+          "actual": "练习文字丁\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "77,920 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 89.0",
+          "actual": "练习文字丁\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "41,415 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "练习文字丁\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "27,054 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "练习文字丁\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1715
+    },
+    {
+      "file": "holdout-08.jpg",
+      "kind": "blur",
+      "language": "chi_sim+eng",
+      "expected": "小字挑战戊",
+      "source_bytes": 100601,
+      "results": [
+        {
+          "candidate": "116,537 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 49.0",
+          "actual": "Tre\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "54,119 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 55.0",
+          "actual": "mat\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "30,974 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 42.0",
+          "actual": "mart\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "22,845 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 49.0",
+          "actual": "Tre\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "103,795 B\n1020×723 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 87.0",
+          "actual": "1\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "39,929 B\n1020×723 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 81.0",
+          "actual": "1\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1932
+    },
+    {
+      "file": "holdout-09.jpg",
+      "kind": "clean",
+      "language": "eng",
+      "expected": "TEST-0725",
+      "source_bytes": 145437,
+      "results": [
+        {
+          "candidate": "159,488 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "TEST-0725\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "65,797 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "TEST-0725\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "39,919 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "TEST-0725\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,215 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "TEST-0725\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "124,627 B\n1020×723 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 0.0",
+          "actual": "TEST -0725\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "42,014 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 88.0",
+          "actual": "TEST-0725\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1507
+    },
+    {
+      "file": "holdout-10.png",
+      "kind": "noise",
+      "language": "eng",
+      "expected": "BATCH-00419",
+      "source_bytes": 1082382,
+      "results": [
+        {
+          "candidate": "178,903 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "BATCH-00419\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "95,051 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "BATCH-00419\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "60,996 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "BATCH-00419\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "100,164 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 90.0",
+          "actual": "BATCH-00419\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "55,484 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "BATCH-00419\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "34,879 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 90.0",
+          "actual": "BATCH-00419\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1573
+    },
+    {
+      "file": "holdout-11.jpg",
+      "kind": "clean",
+      "language": "eng",
+      "expected": "SAMPLE 2026",
+      "source_bytes": 145820,
+      "results": [
+        {
+          "candidate": "159,984 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "SAMPLE 2026\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "66,150 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "SAMPLE 2026\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "40,121 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "SAMPLE 2026\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,389 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 95.0",
+          "actual": "SAMPLE 2026\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "124,454 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 95.0",
+          "actual": "SAMPLE 2026\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "41,839 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "SAMPLE 2026\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1571
+    },
+    {
+      "file": "holdout-12.jpg",
+      "kind": "mild",
+      "language": "eng",
+      "expected": "DEMO-00801",
+      "source_bytes": 191280,
+      "results": [
+        {
+          "candidate": "89,035 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 53.0",
+          "actual": "DEM0-00801\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "49,939 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 60.0",
+          "actual": "DEM0-00801\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,150 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 60.0",
+          "actual": "DEM0-00801\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "165,329 B\n1020×723 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 36.0",
+          "actual": "DEMO0-00801\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "60,841 B\n1020×723 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 77.0",
+          "actual": "DEM0-00801\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,433 B\n1020×723 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 79.0",
+          "actual": "DEM0-00801\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1719
+    },
+    {
+      "file": "holdout-13.png",
+      "kind": "noise",
+      "language": "eng",
+      "expected": "O0I1-00079",
+      "source_bytes": 1082056,
+      "results": [
+        {
+          "candidate": "177,864 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 25.0",
+          "actual": "0011-00079\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "94,359 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 24.0",
+          "actual": "0011-00079\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "60,375 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 0.0",
+          "actual": "0011-00079\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "99,565 B\n1020×723 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 61.0",
+          "actual": "0011-00079\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "55,161 B\n1020×723 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 50.0",
+          "actual": "0011-00079\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "34,595 B\n1020×723 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 21.0",
+          "actual": "0011-00079\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1756
+    },
+    {
+      "file": "holdout-14.jpg",
+      "kind": "rotate8",
+      "language": "eng",
+      "expected": "TRIAL-AZ72",
+      "source_bytes": 168542,
+      "results": [
+        {
+          "candidate": "78,560 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 87.0",
+          "actual": "TRIAL-AZ72\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "42,159 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 87.0",
+          "actual": "TRIAL-AZ72\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "32,166 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 87.0",
+          "actual": "TRIAL-AZ72\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "142,798 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 84.0",
+          "actual": "TRIAL-AZ72\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "49,081 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 85.0",
+          "actual": "TRIAL-AZ72\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "29,965 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 84.0",
+          "actual": "TRIAL-AZ72\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1766
+    },
+    {
+      "file": "holdout-15.jpg",
+      "kind": "lowcontrast",
+      "language": "eng",
+      "expected": "004805",
+      "source_bytes": 300714,
+      "results": [
+        {
+          "candidate": "122,260 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 94.0",
+          "actual": "004805\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "68,602 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 94.0",
+          "actual": "004805\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "42,425 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 94.0",
+          "actual": "004805\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "78,080 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 94.0",
+          "actual": "004805\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "41,255 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 95.0",
+          "actual": "004805\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "26,952 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 96.0",
+          "actual": "004805\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1450
+    },
+    {
+      "file": "holdout-16.jpg",
+      "kind": "blur",
+      "language": "eng",
+      "expected": "TINY-A39",
+      "source_bytes": 100321,
+      "results": [
+        {
+          "candidate": "116,266 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · —",
+          "actual": "",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "53,958 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · —",
+          "actual": "",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "30,887 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · —",
+          "actual": "",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "22,787 B\n1200×850 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · —",
+          "actual": "",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "103,729 B\n1020×723 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · 24.0",
+          "actual": "Taran\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "39,831 B\n1020×723 · jpeg\nUNKNOWN",
+          "status": "#1 · UNKNOWN · —",
+          "actual": "",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1525
+    },
+    {
+      "file": "holdout-17.png",
+      "kind": "clean",
+      "language": "chi_sim+eng",
+      "expected": "虚构A-028",
+      "source_bytes": 697728,
+      "results": [
+        {
+          "candidate": "199,006 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "虚构A-028\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "61,528 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "虚构A-028\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "39,679 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 90.0",
+          "actual": "虚构A-028\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "31,854 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 90.0",
+          "actual": "虚构A-028\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "123,026 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "虚构A-028\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "40,660 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 90.0",
+          "actual": "虚构A-028\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1682
+    },
+    {
+      "file": "holdout-18.jpg",
+      "kind": "noise",
+      "language": "chi_sim+eng",
+      "expected": "演示B-019",
+      "source_bytes": 366179,
+      "results": [
+        {
+          "candidate": "161,061 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "演示B-019\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "91,353 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "演示B-019\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "58,909 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "演示B-019\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "98,335 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "演示B-019\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "54,253 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 90.0",
+          "actual": "演示B-019\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "33,494 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 89.0",
+          "actual": "演示B-019\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1720
+    },
+    {
+      "file": "holdout-19.png",
+      "kind": "mild",
+      "language": "chi_sim+eng",
+      "expected": "测试C-0007",
+      "source_bytes": 835490,
+      "results": [
+        {
+          "candidate": "92,534 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 67.0",
+          "actual": "测试C-0007\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "49,339 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "测试C-0007\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "31,498 B\n1200×850 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 73.0",
+          "actual": "测试C-0007\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "164,204 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 92.0",
+          "actual": "测试C-0007\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "59,522 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 91.0",
+          "actual": "测试C-0007\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "31,629 B\n1020×723 · jpeg\nEXACT",
+          "status": "#1 · EXACT · 86.0",
+          "actual": "测试C-0007\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1838
+    },
+    {
+      "file": "holdout-20.jpg",
+      "kind": "blur",
+      "language": "chi_sim+eng",
+      "expected": "模拟D-081",
+      "source_bytes": 100452,
+      "results": [
+        {
+          "candidate": "116,307 B\n1200×850 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 69.0",
+          "actual": "D0\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "54,199 B\n1200×850 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 84.0",
+          "actual": "D 0\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "30,956 B\n1200×850 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 80.0",
+          "actual": "10-0\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "22,836 B\n1200×850 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 73.0",
+          "actual": "D\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "103,881 B\n1020×723 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 89.0",
+          "actual": "D\n",
+          "export_disabled_before_human": true
+        },
+        {
+          "candidate": "39,902 B\n1020×723 · jpeg\nDIFF",
+          "status": "#1 · DIFF · 86.0",
+          "actual": "D\n",
+          "export_disabled_before_human": true
+        }
+      ],
+      "noCandidates": false,
+      "errorText": null,
+      "source_unchanged": true,
+      "elapsed_ms": 1981
+    }
+  ]
+}

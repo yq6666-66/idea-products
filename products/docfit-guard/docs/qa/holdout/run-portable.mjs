@@ -1,0 +1,15 @@
+import {chromium} from 'playwright';
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';import crypto from 'node:crypto';
+const ROOT=path.dirname(fileURLToPath(import.meta.url));const manifest=JSON.parse(fs.readFileSync(path.join(ROOT,'manifest.json'),'utf8'));const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const result=[];const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||'/tmp/chromium',headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+const ctx=await browser.newContext({viewport:{width:1440,height:900},acceptDownloads:true});const requests=[];await ctx.route('**/*',r=>{const u=r.request().url();if(!u.startsWith('http://127.0.0.1:4174/')){requests.push(u);return r.abort()}return r.continue()});
+const p=await ctx.newPage();p.on('pageerror',e=>console.log('Page error',e.message));
+try{for(const x of manifest){const start=performance.now();let row={file:x.file,kind:x.kind,language:x.lang,expected:x.expected,source_bytes:x.bytes,results:[]};try{
+ await p.goto('http://127.0.0.1:4174/');await p.getByText('English',{exact:true}).click();await p.getByLabel('Import JPG PNG').setInputFiles(path.join(ROOT,x.file));await p.getByLabel('ROI x').waitFor({timeout:20000});
+ const [a,b,c,d]=x.region_normalized;for(const [k,v] of Object.entries({x:a*100,y:b*100,w:(c-a)*100,h:(d-b)*100}))await p.getByLabel('ROI '+k).fill(String(v));
+ await p.getByLabel('OCR language').selectOption(x.lang);await p.getByLabel('Reference text').fill(x.expected);await p.getByLabel('Confirm reference').check();await p.getByLabel('Max size').fill('200');
+ await p.getByText('Generate & verify').click();await p.waitForFunction(()=>!document.querySelector('button')?.textContent.includes('Cancel')&&(!Array.from(document.querySelectorAll('button')).some(b=>b.textContent==='Cancel')),{timeout:180000});
+ const candidates=p.locator('.candidates button');for(let i=0;i<await candidates.count();i++){const candidate=candidates.nth(i);await candidate.click();let text=await candidate.innerText();let status=await p.locator('.review b').first().innerText();const actual=await p.locator('.review code').nth(1).innerText();let disabled=await p.getByText('Download verified material').isDisabled();row.results.push({candidate:text,status,actual,export_disabled_before_human:disabled});}
+ row.noCandidates=await candidates.count()===0;row.errorText=await p.locator('[role=alert]').count()?await p.locator('[role=alert]').innerText():null;row.source_unchanged=sha(fs.readFileSync(path.join(ROOT,x.file)))===x.sha256;
+ }catch(e){row.error=String(e).slice(0,400)}row.elapsed_ms=Math.round(performance.now()-start);result.push(row);fs.writeFileSync(path.join(ROOT,'results.json'),JSON.stringify({manifest_sha:sha(fs.readFileSync(path.join(ROOT,'manifest.json'))),requests,result},null,2));console.log(row.file,row.results.length,row.results.map(y=>y.status.split('·')[1]?.trim()),row.error||row.errorText||'',row.elapsed_ms);}}
+finally{await browser.close();}

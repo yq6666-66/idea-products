@@ -1,0 +1,37 @@
+{
+  "name": "docfit-guard",
+  "version": "1.0.0",
+  "description": "Local image compression and verification",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build",
+    "typecheck": "tsc",
+    "start": "node scripts/serve.mjs",
+    "test": "node --experimental-strip-types --test tests/domain.test.ts",
+    "test:e2e": "node scripts/test-e2e.mjs",
+    "verify": "node scripts/verify.mjs",
+    "package": "python scripts/package.py",
+    "prebuild": "node scripts/prepare-ocr.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@tesseract.js-data/chi_sim": "1.0.0",
+    "@tesseract.js-data/eng": "1.0.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "fflate": "0.8.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tesseract.js": "7.0.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "158.0.1",
+    "@types/node": "26.6.12",
+    "playwright": "1.66.1"
+  },
+  "private": true
+}

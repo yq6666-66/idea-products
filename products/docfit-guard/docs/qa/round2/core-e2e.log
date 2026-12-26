@@ -1,0 +1,90 @@
+DocFit Guard http://127.0.0.1:4174
+suggestion CODE 000123
+results 83,319 B
+1600×1000 · jpeg
+EXACT
+55,651 B
+1600×1000 · jpeg
+EXACT
+44,117 B
+1600×1000 · jpeg
+EXACT
+38,521 B
+1600×1000 · jpeg
+EXACT
+71,304 B
+1360×850 · jpeg
+EXACT
+46,556 B
+1360×850 · jpeg
+EXACT
+M0 PASS 83319 external 0
+NEGATIVE PASS mismatch denies
+NEGATIVE PASS reference edit revokes
+NEGATIVE PASS impossible limit
+NEGATIVE PASS language keeps job
+NEGATIVE PASS report private fields absent
+NEGATIVE PASS refresh clears material
+suggestion CODE 000123
+results 83,319 B
+1600×1000 · jpeg
+EXACT
+55,651 B
+1600×1000 · jpeg
+EXACT
+44,117 B
+1600×1000 · jpeg
+EXACT
+38,521 B
+1600×1000 · jpeg
+EXACT
+71,304 B
+1360×850 · jpeg
+EXACT
+46,556 B
+1360×850 · jpeg
+EXACT
+RACE PASS clear/remove locked during digest
+M0 PASS 83319 external 0
+BATCH PASS two approved items, distinct names, actual ZIP output bytes [ 83319, 83319 ]
+CANCEL PASS no stale candidate after cancel
+console error Warning: Parameter not found: language_model_ngram_on
+console error Warning: Parameter not found: segsearch_max_char_wh_ratio
+console error Warning: Parameter not found: language_model_ngram_space_delimited_language
+console error Warning: Parameter not found: language_model_use_sigmoidal_certainty
+console error Warning: Parameter not found: language_model_ngram_nonmatch_score
+console error Warning: Parameter not found: classify_integer_matcher_multiplier
+console error Warning: Parameter not found: assume_fixed_pitch_char_segment
+console error Warning: Parameter not found: allow_blob_division
+suggestion 学习证明
+console error Warning: Parameter not found: language_model_ngram_on
+console error Warning: Parameter not found: segsearch_max_char_wh_ratio
+console error Warning: Parameter not found: language_model_ngram_space_delimited_language
+console error Warning: Parameter not found: language_model_use_sigmoidal_certainty
+console error Warning: Parameter not found: language_model_ngram_nonmatch_score
+console error Warning: Parameter not found: classify_integer_matcher_multiplier
+console error Warning: Parameter not found: assume_fixed_pitch_char_segment
+console error Warning: Parameter not found: allow_blob_division
+results 31,654 B
+1600×900 · jpeg
+UNKNOWN
+23,798 B
+1600×900 · jpeg
+UNKNOWN
+20,296 B
+1600×900 · jpeg
+UNKNOWN
+18,354 B
+1600×900 · jpeg
+UNKNOWN
+25,109 B
+1360×765 · jpeg
+UNKNOWN
+18,061 B
+1360×765 · jpeg
+UNKNOWN
+review #1 · UNKNOWN · 18.0 Unverified: confidence
+学习证明
+学习证明
+
+I visually checked this region

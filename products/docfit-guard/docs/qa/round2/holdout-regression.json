@@ -1,0 +1,12 @@
+{
+  "r3_same_candidate_records": 120,
+  "total": 120,
+  "status": {
+    "EXACT": 83,
+    "DIFF": 16,
+    "UNKNOWN": 21
+  },
+  "nonlocal": 0,
+  "source_unchanged": 20,
+  "median_ms": 1682.0
+}

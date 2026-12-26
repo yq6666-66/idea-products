@@ -1,0 +1,12 @@
+{
+  "file": "holdout-01.png",
+  "expected": "虚构材料甲",
+  "sourceBytes": 697817,
+  "bytes": 199335,
+  "outputSha": "a901ca289124fcafc7ca9414caf0492aade94f51ea03037364abc5e0a705238d",
+  "display": "199,335 B\n1200×850 · jpeg\nEXACT",
+  "ocr": "#1 · EXACT · 92.0\n虚构材料甲\n虚构材料甲\n\nI visually checked this region",
+  "sourceUnchanged": true,
+  "external": 0,
+  "humanReview": "scripted checkbox actions (not user or visual validation)"
+}

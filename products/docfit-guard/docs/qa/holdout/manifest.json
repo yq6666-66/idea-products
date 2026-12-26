@@ -1,0 +1,522 @@
+[
+  {
+    "file": "holdout-01.png",
+    "sha256": "1c4dda78e987f9220f300497c328c4cbdc52f3b021458de673334d8200a02f49",
+    "expected": "虚构材料甲",
+    "lang": "chi_sim+eng",
+    "kind": "clean",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      202,
+      368,
+      402,
+      432
+    ],
+    "region_normalized": [
+      0.16833333333333333,
+      0.4329411764705882,
+      0.335,
+      0.508235294117647
+    ],
+    "bytes": 697817,
+    "maxBytes": 200000,
+    "constructed_font_px": 34
+  },
+  {
+    "file": "holdout-02.jpg",
+    "sha256": "830a963878cbf0572d104354163f4c7fa0a175c251d9aebbe937008adb99507e",
+    "expected": "测试编号甲七",
+    "lang": "chi_sim+eng",
+    "kind": "clean",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      250,
+      387,
+      470,
+      447
+    ],
+    "region_normalized": [
+      0.20833333333333334,
+      0.45529411764705885,
+      0.39166666666666666,
+      0.5258823529411765
+    ],
+    "bytes": 146315,
+    "maxBytes": 200000,
+    "constructed_font_px": 32
+  },
+  {
+    "file": "holdout-03.png",
+    "sha256": "dcf861105f47ec0e4ae85bfef66a2a6f8217fcc854cef90c916eeea404d130e7",
+    "expected": "练习文本乙",
+    "lang": "chi_sim+eng",
+    "kind": "noise",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      298,
+      350,
+      469,
+      405
+    ],
+    "region_normalized": [
+      0.24833333333333332,
+      0.4117647058823529,
+      0.3908333333333333,
+      0.4764705882352941
+    ],
+    "bytes": 1084383,
+    "maxBytes": 200000,
+    "constructed_font_px": 29
+  },
+  {
+    "file": "holdout-04.jpg",
+    "sha256": "be97ca13977d149a7928ea3e22c2941d60d5ea09210a7f37e806fe309108405e",
+    "expected": "演示日期三月",
+    "lang": "chi_sim+eng",
+    "kind": "noise",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      159,
+      369,
+      331,
+      416
+    ],
+    "region_normalized": [
+      0.1325,
+      0.43411764705882355,
+      0.2758333333333333,
+      0.4894117647058824
+    ],
+    "bytes": 367031,
+    "maxBytes": 200000,
+    "constructed_font_px": 25
+  },
+  {
+    "file": "holdout-05.jpg",
+    "sha256": "a1beb9fe710bf40361fa3fcd76d96e65a6eade4947397e967ee370a2b75cfb9b",
+    "expected": "资料复核完成",
+    "lang": "chi_sim+eng",
+    "kind": "mild",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      207,
+      388,
+      359,
+      430
+    ],
+    "region_normalized": [
+      0.1725,
+      0.45647058823529413,
+      0.2991666666666667,
+      0.5058823529411764
+    ],
+    "bytes": 191140,
+    "maxBytes": 200000,
+    "constructed_font_px": 22
+  },
+  {
+    "file": "holdout-06.jpg",
+    "sha256": "5a75c4916e0cfa90a911f262a3baf4073a5f86a7b517c83765b6ed22cae45fd2",
+    "expected": "虚拟记录丙",
+    "lang": "chi_sim+eng",
+    "kind": "rotate6",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      248,
+      349,
+      460,
+      417
+    ],
+    "region_normalized": [
+      0.20666666666666667,
+      0.41058823529411764,
+      0.38333333333333336,
+      0.49058823529411766
+    ],
+    "bytes": 172227,
+    "maxBytes": 200000,
+    "constructed_font_px": 36
+  },
+  {
+    "file": "holdout-07.png",
+    "sha256": "20fd1889f36ae3e8026b72a92829e9765f8ddc0f3877d9d1c7819857a1443089",
+    "expected": "练习文字丁",
+    "lang": "chi_sim+eng",
+    "kind": "lowcontrast",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      302,
+      369,
+      410,
+      405
+    ],
+    "region_normalized": [
+      0.25166666666666665,
+      0.43411764705882355,
+      0.3416666666666667,
+      0.4764705882352941
+    ],
+    "bytes": 1005915,
+    "maxBytes": 200000,
+    "constructed_font_px": 18
+  },
+  {
+    "file": "holdout-08.jpg",
+    "sha256": "832f8a7349b01aa3f7d70524009062a5cb40b18bb179fc64610f6a84465ed0e6",
+    "expected": "小字挑战戊",
+    "lang": "chi_sim+eng",
+    "kind": "blur",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      161,
+      387,
+      244,
+      419
+    ],
+    "region_normalized": [
+      0.13416666666666666,
+      0.45529411764705885,
+      0.20333333333333334,
+      0.4929411764705882
+    ],
+    "bytes": 100601,
+    "maxBytes": 200000,
+    "constructed_font_px": 13
+  },
+  {
+    "file": "holdout-09.jpg",
+    "sha256": "6e5575886b3baabcd1d63ca6a40c879e6d50fb5cf9caa7f91a640ecf639c9b4d",
+    "expected": "TEST-0725",
+    "lang": "eng",
+    "kind": "clean",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      201,
+      347,
+      428,
+      405
+    ],
+    "region_normalized": [
+      0.1675,
+      0.4082352941176471,
+      0.3566666666666667,
+      0.4764705882352941
+    ],
+    "bytes": 145437,
+    "maxBytes": 200000,
+    "constructed_font_px": 36
+  },
+  {
+    "file": "holdout-10.png",
+    "sha256": "3790ac5a8e47e32bf958b9709316e56870aae84b6022321db0877507b7504c5a",
+    "expected": "BATCH-00419",
+    "lang": "eng",
+    "kind": "noise",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      250,
+      365,
+      483,
+      415
+    ],
+    "region_normalized": [
+      0.20833333333333334,
+      0.4294117647058823,
+      0.4025,
+      0.48823529411764705
+    ],
+    "bytes": 1082382,
+    "maxBytes": 200000,
+    "constructed_font_px": 30
+  },
+  {
+    "file": "holdout-11.jpg",
+    "sha256": "989c69358e5c1401f26cd42e37c86277030a3f305d8f0b6c6a69725a340d24dc",
+    "expected": "SAMPLE 2026",
+    "lang": "eng",
+    "kind": "clean",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      298,
+      384,
+      516,
+      430
+    ],
+    "region_normalized": [
+      0.24833333333333332,
+      0.45176470588235296,
+      0.43,
+      0.5058823529411764
+    ],
+    "bytes": 145820,
+    "maxBytes": 200000,
+    "constructed_font_px": 28
+  },
+  {
+    "file": "holdout-12.jpg",
+    "sha256": "233e5ff085bc3db58bb0c0dba9ea2ba5c27aaae5588f3ca31907d0c28a375a87",
+    "expected": "DEMO-00801",
+    "lang": "eng",
+    "kind": "mild",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      159,
+      349,
+      326,
+      389
+    ],
+    "region_normalized": [
+      0.1325,
+      0.41058823529411764,
+      0.27166666666666667,
+      0.4576470588235294
+    ],
+    "bytes": 191280,
+    "maxBytes": 200000,
+    "constructed_font_px": 24
+  },
+  {
+    "file": "holdout-13.png",
+    "sha256": "613a36d47c5c54c5d83410bb713754d4359c37bc13e0949c90a6a9c32f0c4310",
+    "expected": "O0I1-00079",
+    "lang": "eng",
+    "kind": "noise",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      206,
+      367,
+      373,
+      407
+    ],
+    "region_normalized": [
+      0.17166666666666666,
+      0.43176470588235294,
+      0.31083333333333335,
+      0.4788235294117647
+    ],
+    "bytes": 1082056,
+    "maxBytes": 200000,
+    "constructed_font_px": 24
+  },
+  {
+    "file": "holdout-14.jpg",
+    "sha256": "740099244a356113728584eaf9a67d7e9c0c9958a96819a0a899a378270816d5",
+    "expected": "TRIAL-AZ72",
+    "lang": "eng",
+    "kind": "rotate8",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      249,
+      384,
+      464,
+      435
+    ],
+    "region_normalized": [
+      0.2075,
+      0.45176470588235296,
+      0.38666666666666666,
+      0.5117647058823529
+    ],
+    "bytes": 168542,
+    "maxBytes": 200000,
+    "constructed_font_px": 32
+  },
+  {
+    "file": "holdout-15.jpg",
+    "sha256": "e4f4bce5cdbef12062d23dc6c6a4514e9e690712a76c7494b3803793c5eabb47",
+    "expected": "004805",
+    "lang": "eng",
+    "kind": "lowcontrast",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      302,
+      350,
+      385,
+      381
+    ],
+    "region_normalized": [
+      0.25166666666666665,
+      0.4117647058823529,
+      0.32083333333333336,
+      0.44823529411764707
+    ],
+    "bytes": 300714,
+    "maxBytes": 200000,
+    "constructed_font_px": 18
+  },
+  {
+    "file": "holdout-16.jpg",
+    "sha256": "3e5483f9f71004c6cc187b4814817b92fcbff8fd1ce4a38d82b57782f7072b0d",
+    "expected": "TINY-A39",
+    "lang": "eng",
+    "kind": "blur",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      160,
+      367,
+      228,
+      393
+    ],
+    "region_normalized": [
+      0.13333333333333333,
+      0.43176470588235294,
+      0.19,
+      0.4623529411764706
+    ],
+    "bytes": 100321,
+    "maxBytes": 200000,
+    "constructed_font_px": 11
+  },
+  {
+    "file": "holdout-17.png",
+    "sha256": "cd2ff847cabf3d9d3df3784c7c32452361449a7fad184c0ec3919bce82dc3d66",
+    "expected": "虚构A-028",
+    "lang": "chi_sim+eng",
+    "kind": "clean",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      202,
+      386,
+      384,
+      449
+    ],
+    "region_normalized": [
+      0.16833333333333333,
+      0.4541176470588235,
+      0.32,
+      0.528235294117647
+    ],
+    "bytes": 697728,
+    "maxBytes": 200000,
+    "constructed_font_px": 33
+  },
+  {
+    "file": "holdout-18.jpg",
+    "sha256": "780a669413c4f31856fbef0a2be875c22b9104eb3ffb6c9db9bdf357de8edd1d",
+    "expected": "演示B-019",
+    "lang": "chi_sim+eng",
+    "kind": "noise",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      253,
+      351,
+      392,
+      398
+    ],
+    "region_normalized": [
+      0.21083333333333334,
+      0.41294117647058826,
+      0.32666666666666666,
+      0.4682352941176471
+    ],
+    "bytes": 366179,
+    "maxBytes": 200000,
+    "constructed_font_px": 25
+  },
+  {
+    "file": "holdout-19.png",
+    "sha256": "edcefc9b32cf6bba2aa395e75a7e52220464aa80bbd58b017f491265f1e918e7",
+    "expected": "测试C-0007",
+    "lang": "chi_sim+eng",
+    "kind": "mild",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      302,
+      370,
+      424,
+      408
+    ],
+    "region_normalized": [
+      0.25166666666666665,
+      0.43529411764705883,
+      0.35333333333333333,
+      0.48
+    ],
+    "bytes": 835490,
+    "maxBytes": 200000,
+    "constructed_font_px": 20
+  },
+  {
+    "file": "holdout-20.jpg",
+    "sha256": "79f1d6f9dc6625887fee67f9e9ba1125ba47d071d6768eb52a0ae09ffc49b711",
+    "expected": "模拟D-081",
+    "lang": "chi_sim+eng",
+    "kind": "blur",
+    "source_oriented_px": [
+      1200,
+      850
+    ],
+    "region_xyxy": [
+      161,
+      387,
+      250,
+      420
+    ],
+    "region_normalized": [
+      0.13416666666666666,
+      0.45529411764705885,
+      0.20833333333333334,
+      0.49411764705882355
+    ],
+    "bytes": 100452,
+    "maxBytes": 200000,
+    "constructed_font_px": 15
+  }
+]

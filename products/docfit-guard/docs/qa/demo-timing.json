@@ -1,0 +1,51 @@
+{
+  "duration": 185.000497094,
+  "frames": 370,
+  "events": [
+    {
+      "stage": "start Chinese UI",
+      "seconds": 0.099
+    },
+    {
+      "stage": "English UI",
+      "seconds": 8.115
+    },
+    {
+      "stage": "synthetic original",
+      "seconds": 17.317
+    },
+    {
+      "stage": "ROI coordinates + English",
+      "seconds": 33.769
+    },
+    {
+      "stage": "local OCR suggestion",
+      "seconds": 50.436
+    },
+    {
+      "stage": "confirm source and white background rule",
+      "seconds": 68.129
+    },
+    {
+      "stage": "candidate OCR result",
+      "seconds": 88.378
+    },
+    {
+      "stage": "human review simulated",
+      "seconds": 110.175
+    },
+    {
+      "stage": "actual download",
+      "seconds": 127.075
+    },
+    {
+      "stage": "mismatch blocks output",
+      "seconds": 145.446
+    },
+    {
+      "stage": "return Chinese UI",
+      "seconds": 178.097
+    }
+  ],
+  "method": "real Playwright browser screenshots sampled approximately twice per second; simulated reviewer clicks; no audio"
+}

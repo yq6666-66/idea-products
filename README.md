@@ -38,6 +38,8 @@
 16. [`codex-clone-launcher`](./products/codex-clone-launcher/) 为多个 Codex Desktop 实例创建独立的配置和数据目录。
 17. [`codex-reconnecting-troubleshooting`](./products/codex-reconnecting-troubleshooting/) 排查 Windows 上 Codex Desktop 在代理或 VPN 环境下反复重连的问题。
 
+18. [`docfit-guard`](./products/docfit-guard/)：压小不压糊，离线 JPG/PNG 材料压缩验收与关键区域 OCR、人审双闸门，支持中英文、十份材料批量、匿名报告。演示：[185秒实际操作](./products/docfit-guard/docs/qa/demo.mp4)；[R3 验收矩阵](./products/docfit-guard/docs/qa/round2/MATRIX.md)。
+
 使用时请先进入对应的产品目录。原文档中的旧仓库地址已停用，历史版本见 [Releases](https://github.com/yq6666-66/idea-products/releases)，标签以产品名开头。各项目保留自己的许可证和构建说明。
 
 ## 许可

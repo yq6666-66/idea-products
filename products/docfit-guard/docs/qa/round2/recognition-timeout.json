@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "faultInjection": "intercept outgoing recognize job after actual model initialization",
+  "elapsed_ms": 45925,
+  "fault": {
+    "created": 1,
+    "terminated": 1,
+    "active": 0,
+    "dropRecognize": true,
+    "actions": [
+      "load",
+      "loadLanguage",
+      "initialize",
+      "setParameters",
+      "recognize"
+    ]
+  },
+  "failedReview": "#1 · UNKNOWN · —",
+  "recovery": {
+    "created": 2,
+    "terminated": 2,
+    "active": 0,
+    "dropRecognize": false,
+    "actions": [
+      "load",
+      "loadLanguage",
+      "initialize",
+      "setParameters",
+      "recognize",
+      "load",
+      "loadLanguage",
+      "initialize",
+      "setParameters",
+      "recognize",
+      "setParameters",
+      "recognize",
+      "setParameters",
+      "recognize",
+      "setParameters",
+      "recognize",
+      "setParameters",
+      "recognize",
+      "setParameters",
+      "recognize"
+    ]
+  },
+  "recoveredReview": "#1 · EXACT · 94.0",
+  "noNonLocalRequests": true,
+  "gateDisabledBeforeManualReview": true
+}

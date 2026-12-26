@@ -1,0 +1,55 @@
+
+> docfit-guard@1.0.0 test
+> node --experimental-strip-types --test tests/domain.test.ts
+
+✔ valid PNG header (1.304039ms)
+✔ bad magic (0.222324ms)
+✔ oversize before decode (0.122955ms)
+✔ animated PNG reject (0.098208ms)
+✔ zero file (0.108993ms)
+✔ max exact (0.174633ms)
+✔ max+1 fails (0.069624ms)
+✔ format fail (1.07161ms)
+✔ orientation fail (0.156616ms)
+✔ dimensions fail (0.149104ms)
+✔ rule contradiction (0.097877ms)
+✔ size unit integer only (0.07984ms)
+✔ valid ROI (0.076445ms)
+✔ empty ROI (0.049915ms)
+✔ out of bounds ROI (0.039659ms)
+✔ integer crop (0.5262ms)
+✔ strict preserves zero (0.06679ms)
+✔ strict preserves O and 0 (0.074041ms)
+✔ strict removes OCR trailing line (0.041673ms)
+✔ low confidence unknown (0.043215ms)
+✔ missing confidence unknown (0.041612ms)
+✔ empty unknown (0.037817ms)
+✔ no source confirmation (0.041833ms)
+✔ exact (0.073992ms)
+✔ all pass (0.157396ms)
+✔ revision stale (0.029204ms)
+✔ source stale (0.017787ms)
+✔ run stale (0.015594ms)
+✔ not reviewed (0.020561ms)
+✔ whole omitted (0.015343ms)
+✔ no region (0.015092ms)
+✔ hard fail (0.014352ms)
+✔ OCR mismatch (0.018688ms)
+✔ grid bounded (0.243475ms)
+✔ PNG no quality sweep (0.097266ms)
+✔ impossible dims (0.071237ms)
+✔ safe basename (0.285018ms)
+✔ windows reserved name (0.115344ms)
+✔ hash stable (12.148981ms)
+✔ R04 both dimension boundaries inclusive (0.229875ms)
+✔ OCR08 same OCR misreading is not accepted against independently confirmed truth (0.123466ms)
+✔ OCR05 missing one character (0.050896ms)
+✔ ROI04 edge clipping stays in actual dimensions (0.074471ms)
+ℹ tests 43
+ℹ suites 0
+ℹ pass 43
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.34584

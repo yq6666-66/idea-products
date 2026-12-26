@@ -1,0 +1,46 @@
+{
+  "reports": {
+    "zh": {
+      "file": "文件",
+      "state": "状态",
+      "trials": "编码次数",
+      "approved": "已复核",
+      "pending": "未通过/待核验"
+    },
+    "en": {
+      "file": "File",
+      "state": "Status",
+      "trials": "Trials",
+      "approved": "Reviewed",
+      "pending": "Not verified"
+    }
+  },
+  "before": {
+    "Nodes": 540,
+    "JSHeapUsedSize": 5374244,
+    "JSHeapTotalSize": 10665984
+  },
+  "loaded": {
+    "Nodes": 2183,
+    "JSHeapUsedSize": 10695856,
+    "JSHeapTotalSize": 16171008
+  },
+  "cleared": {
+    "Nodes": 84,
+    "JSHeapUsedSize": 4196880,
+    "JSHeapTotalSize": 5652480
+  },
+  "live": {
+    "workers": 0,
+    "created": 10,
+    "terminated": 10,
+    "urls": 2
+  },
+  "after": {
+    "workers": 0,
+    "created": 10,
+    "terminated": 10,
+    "urls": 0
+  },
+  "external": []
+}
