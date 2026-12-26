@@ -14,11 +14,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yq6666-66/codex-clone-launcher.git"
+    "url": "git+https://github.com/yq6666-66/idea-products.git",
+    "directory": "products/codex-clone-launcher"
   },
-  "homepage": "https://github.com/yq6666-66/codex-clone-launcher#readme",
+  "homepage": "https://github.com/yq6666-66/idea-products/tree/main/products/codex-clone-launcher#readme",
   "bugs": {
-    "url": "https://github.com/yq6666-66/codex-clone-launcher/issues"
+    "url": "https://github.com/yq6666-66/idea-products/issues"
   },
   "type": "module",
   "scripts": {

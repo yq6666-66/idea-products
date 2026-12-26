@@ -264,7 +264,7 @@ _RULES = [
 
 RULES: dict[str, Rule] = {r.id: r for r in _RULES}
 
-DOCS_URL = "https://github.com/yq6666-66/docxtpl-lint/blob/main/docs/rules.md"
+DOCS_URL = "https://github.com/yq6666-66/idea-products/blob/main/products/docxtpl-lint/docs/rules.md"
 
 
 def help_url(rule_id: str) -> str:

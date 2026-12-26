@@ -1,5 +1,7 @@
 # Codex Clone Launcher
 
+Run build commands in `products/codex-clone-launcher`. The standalone release workflow described below is retained for reference and is inactive here. The old updater endpoint is retired. Use the [archived release](https://github.com/yq6666-66/idea-products/releases/tag/codex-clone-launcher%2Fv0.24.13) for manual downloads.
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 Codex Clone Launcher is a small Tauri desktop app for creating isolated Codex Desktop profiles. Each clone gets its own `CODEX_HOME`, so different clones can use different accounts or quota pools while applying a manually extracted sync package when you choose to inherit local data.
@@ -53,8 +55,8 @@ Prerequisites:
 3. Tauri system prerequisites for your OS
 
 ```powershell
-git clone https://github.com/yq6666-66/codex-clone-launcher.git
-cd codex-clone-launcher
+git clone https://github.com/yq6666-66/idea-products.git
+cd idea-products/products/codex-clone-launcher
 npm ci
 npm run tauri:dev
 ```

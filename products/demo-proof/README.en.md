@@ -6,7 +6,7 @@ Build a shareable, bilingual dashboard covering a particular demo version, its a
 
 ## Authoring
 
-Requires Python 3.11+ and a browser; no Python packages to install.
+Run the commands below in `products/demo-proof`. Requires Python 3.11+ and a browser; no Python packages to install.
 
 ```sh
 python -m demo_proof edit --workspace ./workspace/my-project

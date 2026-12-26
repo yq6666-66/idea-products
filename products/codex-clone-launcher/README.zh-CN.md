@@ -1,5 +1,7 @@
 # Codex 分身启动器
 
+请在 `products/codex-clone-launcher` 下执行构建命令。下文的独立仓库发布流程仅供参考，当前仓库未启用该发布工作流。旧版自动更新地址已失效，请从 [历史发行版](https://github.com/yq6666-66/idea-products/releases/tag/codex-clone-launcher%2Fv0.24.13) 手动下载。
+
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 Codex 分身启动器是一个小型 Tauri 桌面应用，用于创建相互隔离的 Codex Desktop 分身。每个分身都有独立的 `CODEX_HOME`，可以使用不同账号或额度池；只有在你明确选择继承本地数据时，才会应用手动提取的同步包。
@@ -53,8 +55,8 @@ Codex 分身启动器是一个小型 Tauri 桌面应用，用于创建相互隔�
 3. 目标系统对应的 Tauri 前置环境
 
 ```powershell
-git clone https://github.com/yq6666-66/codex-clone-launcher.git
-cd codex-clone-launcher
+git clone https://github.com/yq6666-66/idea-products.git
+cd idea-products/products/codex-clone-launcher
 npm ci
 npm run tauri:dev
 ```

@@ -4,11 +4,11 @@
 
 **A static linter for [docxtpl](https://github.com/elapouya/python-docx-template) (python-docx-template) Word templates. It finds broken tags, silently lost content and data mismatches, points each one to the exact paragraph and table cell, and gives CI-friendly exit codes.**
 
-**[▶ Try it in your browser](https://yq6666-66.github.io/docxtpl-lint/)**: drop in a `.docx` to see the report. The file stays on your computer; the linter runs locally via Pyodide.
+In `products/docxtpl-lint`, run `python -m pip install .` followed by `docxtpl-lint --help`.
 
-![docxtpl-lint output](https://raw.githubusercontent.com/yq6666-66/docxtpl-lint/main/docs/demo.svg)
+![docxtpl-lint output](docs/demo.svg)
 
-> Not affiliated with python-docx-template. Tested against docxtpl 0.20.2; CI also checks weekly against docxtpl's latest release and master.
+> Not affiliated with python-docx-template. Tested against docxtpl 0.20.2.
 
 ## Why
 
@@ -164,7 +164,7 @@ Use `--format F`, `-o FILE`, and `--report FORMAT:FILE` (repeatable) to write se
 
 ```yaml
 - uses: actions/checkout@v7
-- uses: yq6666-66/docxtpl-lint@v2.0.1
+- uses: yq6666-66/idea-products@docxtpl-lint/v2.0.1
   with:
     files: |
       templates/**/*.docx
@@ -179,8 +179,8 @@ Use `--format F`, `-o FILE`, and `--report FORMAT:FILE` (repeatable) to write se
 
 ```yaml
 repos:
-  - repo: https://github.com/yq6666-66/docxtpl-lint
-    rev: v2.0.1
+  - repo: https://github.com/yq6666-66/idea-products
+    rev: docxtpl-lint/v2.0.1
     hooks:
       - id: docxtpl-lint
         # args: [--data, tests/sample_context.json]
@@ -216,9 +216,9 @@ schema = infer_schema(["invoice.docx"])
 
 Templates can be paths, bytes or binary file objects. A passed `jinja_env` supplies the custom filter and test names and the autoescape setting, and is never modified. The API follows semantic versioning. See **[docs/api.md](docs/api.md)**.
 
-### Playground
+### Browser playground source
 
-**[yq6666-66.github.io/docxtpl-lint](https://yq6666-66.github.io/docxtpl-lint/)** runs the same linter in the browser (Pyodide). It shows findings, fix suggestions and the inferred schema and sample data. Nothing is uploaded.
+The original hosted playground is retired. See the [web source](site/) and [build script](scripts/build_site.sh).
 
 ## Configuration
 

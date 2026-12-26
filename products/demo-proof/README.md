@@ -6,7 +6,7 @@
 
 ## 作者端
 
-需要 Python 3.11+ 和桌面浏览器，无需安装 Python 包。克隆或解压源代码，从仓库根目录启动：
+需要 Python 3.11+ 和桌面浏览器，无需安装 Python 包。克隆或解压源代码，进入 `products/demo-proof` 后运行以下命令。
 
 ```sh
 python -m demo_proof edit --workspace ./workspace/my-project

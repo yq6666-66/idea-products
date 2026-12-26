@@ -4,11 +4,11 @@
 
 **[docxtpl](https://github.com/elapouya/python-docx-template)（python-docx-template）Word 模板的静态检查工具。它能发现写坏的标签、被静默丢掉的内容和数据不匹配，把每个问题定位到具体段落和表格单元格，并返回适合 CI 使用的退出码。**
 
-**[▶ 在浏览器里试用](https://yq6666-66.github.io/docxtpl-lint/)**：拖入一个 `.docx` 就能看到报告。文件不会离开你的电脑，检查通过 Pyodide 在本地运行。
+在 `products/docxtpl-lint` 下运行 `python -m pip install .`，再用 `docxtpl-lint --help` 查看命令。
 
-![docxtpl-lint 输出](https://raw.githubusercontent.com/yq6666-66/docxtpl-lint/main/docs/demo-zh.svg)
+![docxtpl-lint 输出](docs/demo-zh.svg)
 
-> 与 python-docx-template 官方无关。基于 docxtpl 0.20.2 测试，CI 每周还会对照 docxtpl 最新发布版和 master 检查。
+> 与 python-docx-template 官方无关。基于 docxtpl 0.20.2 测试，CI 每周还会对照 docxtpl 最新发布版和 master 检查。。
 
 ## 为什么需要它
 
@@ -164,7 +164,7 @@ docxtpl-lint templates/*.docx --baseline bl.json         # 只有新问题才失
 
 ```yaml
 - uses: actions/checkout@v7
-- uses: yq6666-66/docxtpl-lint@v2.0.1
+- uses: yq6666-66/idea-products@docxtpl-lint/v2.0.1
   with:
     files: |
       templates/**/*.docx
@@ -179,8 +179,8 @@ docxtpl-lint templates/*.docx --baseline bl.json         # 只有新问题才失
 
 ```yaml
 repos:
-  - repo: https://github.com/yq6666-66/docxtpl-lint
-    rev: v2.0.1
+  - repo: https://github.com/yq6666-66/idea-products
+    rev: docxtpl-lint/v2.0.1
     hooks:
       - id: docxtpl-lint
         # args: [--data, tests/sample_context.json]
@@ -216,9 +216,9 @@ schema = infer_schema(["invoice.docx"])
 
 模板可以传路径、bytes 或二进制文件对象。传入的 `jinja_env` 会提供自定义过滤器、测试名和 autoescape 设置，且不会被修改。API 遵循语义化版本，详见 **[docs/api.md](docs/api.md)**。
 
-### 在线试用
+### 浏览器版源码
 
-**[yq6666-66.github.io/docxtpl-lint](https://yq6666-66.github.io/docxtpl-lint/)** 在浏览器里（Pyodide）运行同一个检查器，可以看到问题列表、修复建议、推断出的 schema 和示例数据，文件不会上传。
+旧试用页已停用。[网页源码](site/) 和 [构建脚本](scripts/build_site.sh) 仍可查看。
 
 ## 配置
 

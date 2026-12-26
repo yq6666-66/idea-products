@@ -21,7 +21,7 @@
 <h1>docxtpl-lint playground</h1>
 <p class="sub">Lint a <a href="https://github.com/elapouya/python-docx-template">docxtpl</a> Word template in your browser.
 The file never leaves your computer: the linter runs locally via <a href="https://pyodide.org">Pyodide</a>.
-· <a href="https://github.com/yq6666-66/docxtpl-lint">GitHub</a></p>
+· <a href="https://github.com/yq6666-66/idea-products/tree/main/products/docxtpl-lint">GitHub</a></p>
 
 <div id="drop">Drop a <b>.docx</b> template here or click to choose<input id="file" type="file" accept=".docx" hidden></div>
 <div class="row">
@@ -44,7 +44,7 @@ let lastName = null, lastBytes = null;
 
 const slow = setTimeout(() => {
   if (out.textContent.startsWith("Loading")) out.innerHTML = '<span class="warn">Still loading Python… On a slow or offline network ' +
-    'this can fail; the same checks run locally with <code>pip install "docxtpl-lint @ git+https://github.com/yq6666-66/docxtpl-lint"</code>.</span>';
+    'this can fail; the same checks run locally with <code>pip install "docxtpl-lint @ git+https://github.com/yq6666-66/idea-products.git#subdirectory=products/docxtpl-lint"</code>.</span>';
 }, 30000);
 const ready = (async () => {
   const py = await loadPyodide();
